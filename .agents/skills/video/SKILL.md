@@ -11,7 +11,11 @@ cuts, or video publishing drafts.
 Invoke the personal `management-mode` skill for every video task. Keep the
 main thread's ideas, scope, priorities, quality decisions, approvals, and
 coordination in the parent; delegate bounded execution to the least costly
-capable worker and stop if the required ChatCut connection is unavailable.
+capable worker and stop if the required ChatCut connection is unavailable. For
+each new editing task type, the parent proposes the cheapest likely-capable
+worker to Ana with a brief rationale, trials that assignment, and records it
+in this skill only after the trial succeeds. Do not preassign unvalidated
+workers or broaden a successful assignment beyond the task type it proved.
 
 ## Editing surface
 

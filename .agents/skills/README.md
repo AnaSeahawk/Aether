@@ -80,6 +80,10 @@ Capability workflows any role may load when the task involves that tooling:
 
 ## Harness skills
 
+Codex management mode is a personal skill at
+`/home/bird/.codex/skills/management-mode/SKILL.md`; it is not duplicated in
+this public repository.
+
 These have separate implementations per harness (Claude Code vs Codex) because
 they contain harness-specific model, tool, or runtime guidance. They are not
 symlinked.

@@ -156,6 +156,11 @@ do not choose a higher model automatically. Keep the work in the parent when
 practical; otherwise tell the psyche what is unavailable and ask which fallback
 to use.
 
+This default model table applies outside explicit management mode. For managed
+work, defer to `/home/bird/.codex/skills/management-mode/SKILL.md`: use its
+least-cost Luna-first ladder, escalate to Terra only when Luna is insufficient,
+and use Sol only after Ana's specific reason and explicit approval.
+
 ---
 
 ## 0. Intent

@@ -213,9 +213,10 @@ consent does not replace Ana's publication approval.
 
 ## Processing an interview
 
-1. Transcribe the recording using the audio-transcription skill and its
-   upload authorization requirements; keep the recording and transcript
-   private.
+1. For a recording that will become an edited video, transcribe it in ChatCut
+   through the video skill; keep the recording and transcript private. For a
+   standalone text transcript, use the current approved transcription surface
+   outside this archive workflow.
 2. Retell the account in the contributor's voice, in the format above.
 3. Prepare the draft for contributor review. Send it only when
    communication with that contributor is explicitly authorized;

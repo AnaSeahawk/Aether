@@ -1,12 +1,17 @@
 ---
 name: video
-description: Use ChatCut for editable video timelines, cuts, captions, exports, and review; use the transcription skill only for a standalone timed transcript.
+description: Use ChatCut for editable video timelines, fresh transcription, captions, exports, and review.
 ---
 
 # Video work
 
 Load this skill for work involving recordings, video edits, captions, short
 cuts, or video publishing drafts.
+
+Invoke the personal `management-mode` skill for every video task. Keep the
+main thread's ideas, scope, priorities, quality decisions, approvals, and
+coordination in the parent; delegate bounded execution to the least costly
+capable worker and stop if the required ChatCut connection is unavailable.
 
 ## Editing surface
 
@@ -24,14 +29,12 @@ editing substitute. If ChatCut tools are unavailable, stop at the connection
 blocker and report the exact missing connection or authentication step. Do not
 install ChatCut, start authentication, or silently switch editors.
 
-Fresh transcription needed for a ChatCut video edit should use ChatCut's
+Fresh transcription needed for a ChatCut video edit must use ChatCut's
 transcription workflow. Existing timed SRT or transcript files may be read for
 review, candidate selection, and editorial planning; do not treat them as
 permission to publish or as a replacement for checking the source in ChatCut.
 
-For a standalone timed transcript with no video edit, use the separate
-`audio-transcription` skill and its authorization boundary. That skill's local
-audio extraction plumbing is not an editing route.
+Do not create a separate local transcription workflow for video work.
 
 ## Optional audio-first work
 
@@ -65,7 +68,6 @@ explicit privacy commitment or separate authorization.
 
 ## Related skills
 
-- `.agents/skills/audio-transcription/SKILL.md` — standalone timed transcripts
 - `.agents/skills/sensitive-content/SKILL.md` — privacy and consent boundaries
 - `.agents/skills/curator/SKILL.md` — publication and review workflow
 - `AGENTS.md` — repository authority and release boundaries

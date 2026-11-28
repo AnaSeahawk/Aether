@@ -69,13 +69,9 @@ Load only the skill files the work actually triggers:
 - Read `.agents/skills/water-of-life/SKILL.md` when working with The Water of
   Life archive: contributor entries, templates, transcript processing, or
   methodology.
-- Read `.agents/skills/audio-transcription/SKILL.md` when transcribing an
-  existing audio or video file. Use its hosted route unless Ana explicitly
-  requests the offline fallback.
 - Read `.agents/skills/video/SKILL.md` when editing recordings, making video
-  cuts or captions in ChatCut, or preparing video publishing drafts. Use
-  `.agents/skills/audio-transcription/SKILL.md` for a standalone timed
-  transcript.
+  cuts or captions in ChatCut, preparing video publishing drafts, or needing a
+  fresh transcript for a video edit.
 - Read `.agents/skills/passwords/SKILL.md` before any task involving passwords,
   API tokens, credentials, or `gopass`.
 - Read `.agents/skills/solar-journal/SKILL.md` when working on The Solar

@@ -87,6 +87,23 @@ them as written; do not write new sentences in that shape.
 - Each sign spans exactly 30°.
 - One degree ≈ one day (~0.9856° per day, varies with orbital speed).
 
+### One zodiac: the Sun's
+
+All astrology is solar. The zodiac is the Sun's cycle on the ecliptic,
+begun at the vernal equinox (Aries 1º). Any cycle, the lunation
+included, can be divided and read the same way: two (summer and winter),
+eight (the eighth fractions), twelve (the signs), twenty-seven (the
+nakṣatras, 13°20′ each from Aries 1º), twenty-eight (the Arabian
+mansions), 108, 360.
+
+There is no sidereal zodiac. It comes from misreading old notes that
+used the fixed stars to locate the zodiac in their own time. The fixed
+stars move forward through the zodiac, not the other way around. Never
+convert a chart to sidereal or apply an ayanāṃśa, and give nakṣatras as
+divisions of this same solar cycle. State it; don't debate it. Source:
+Li Goldragon, *The Book of Sol*, `sol-luna/Sidereal.md` and
+`sol-luna/The_Zodiac.md` (github.com/LiGoldragon/TheBookOfSol).
+
 ### Anno Mundi year count
 
 From Jason Breshears' Archaix research. An ancient year-count system

@@ -174,6 +174,7 @@ before spawning it.
 - **No dead code or unused dependencies.** Remove what you add if unused.
 - **No speculative features.** Implement only what is asked or clearly required.
 - **No destructive commands.** Never delete user data or repo history.
+- **No offline models.** Never download an offline model (transcription or any other purpose) onto this host. Use the hosted OpenAI transcription.
 - **No deferring to the psyche.** When a task requires tool configuration, environment setup, shell commands, or other mechanical work the agent can perform, the agent does it. Never ask the psyche to run a command, configure a tool, or complete setup steps that the agent has the ability to execute. The psyche delegates work to the agent, not the other way around.
 
 ## 2. Repo Hygiene

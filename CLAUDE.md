@@ -16,3 +16,6 @@ judgment. Use a higher-reasoning model only when Ana explicitly authorizes it.
 Subagents receive narrow context and return concise results. A subagent that
 changes files claims its exact paths, validates its work, commits and pushes its
 owned change, and releases its lane before returning.
+
+Never download an offline model onto this host, for transcription or any
+other reason. Transcribe audio with the hosted OpenAI service.

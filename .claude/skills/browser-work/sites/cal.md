@@ -15,3 +15,8 @@
 - The MCP is signed in to the main account only. It can read availability and book or cancel on the second account (as a guest), but editing the second account's events goes through Chrome, where Ana signs in to it.
 - **Second account must keep "Hide organizer's email" on every event**, or bookers see the private address. Its Google sign-up also brought in the private name, which was changed to Ana Seahawk.
 - Cloudflare's human check fails in the built-in browser pane; sign-ups go in Chrome.
+- **Event settings routes (new layout, Dec 2026):** `app.cal.com/links/<short-uuid>?tabName=` `setup`, `availability`, `limits` (notice, slot interval, future-bookings date range), `payment` (paid booking, seats), `privacy` (Hide organizer's email, requires confirmation), `apps`. The "Search link settings" button finds any setting by name. Hidden-from-profile is the switch on the event's row in `/links` (on = shown).
+- **Description editor:** typing a URL gets cut by the autolinker; dispatch a paste event with the URL instead.
+- **Time fields on schedules** are text inputs: select all, type `2:30pm`, Tab.
+- **PayPal setup:** `app.cal.com/apps/paypal` → Install app → `/apps/paypal/setup` asks for Client ID and Secret key (Ana types them).
+- **Permission:** a helper's create/save clicks on Cal.com were refused (5 Dec 2026); the main agent does Cal.com edits itself.

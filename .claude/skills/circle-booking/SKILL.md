@@ -54,6 +54,10 @@ For each seat, make one event with the same title, words and length:
   as each seat's location. The MCP's `update_event_type` rejects locations;
   `call_api_operation` with `EventTypesController_2026_06_12_updateEventType`
   and `{"type":"link","link":…,"public":false}` works.
+- **Mark the Circle's Google Calendar event Free** (`transparency:
+  transparent`, `sendUpdates=none`). Ana's primary calendar is checked for
+  conflicts on the main account, so a busy Meet event hides the speaking
+  seat's hour (found 5 Dec 2026).
 - **Thank-you page:** Cal.com's own. A success redirect needs a paid team
   plan (refused 5 Dec 2026).
 - **Second account only:** turn on *Hide organizer's email* on every event.

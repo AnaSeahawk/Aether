@@ -62,3 +62,11 @@ Waiting for Ana, back in the office:
 1. **PayPal on the speaking seat**: US$10, on booking. API can't set it; needs Claude in Chrome connected (it wasn't), then the Apps tab of event 8186216. Until then the seat books free, but it's hidden and unlinked.
 2. **PayPal on the second account**: Ana creates a Live REST app at developer.paypal.com (same PayPal account), installs PayPal in the second Cal.com account with its Client ID and Secret. Her keys, entered by her.
 3. Then: the **listening seat** on the second account via Chrome (same title pattern, Meet link, Hide organizer's email, US$5), **listening cap** from Ana (was 100), wire the button, then her "publish", the links, the letter.
+
+## Evening of 5 December
+
+- Programme: "Until the next Circle, worth watching" removed (no future dates on the page); Curtain reads "Closing". Li now introduced as astrologer and guest speaker, a guide to the language of the sky in ordinary days.
+- **Two Circle styles, named:** Open Circle (one ring, hand raised, host invites) and **Witnessed Circle** (two rings; the Living Year style). Groups choose by size. No separate Circles page, no Mother Spirit link.
+- Conversations & Circles rebuilt (website `b787020`, local): booking first, then subjects, then the two styles side by side (ring-of-eight image; new two-ring diagram), "How a Witnessed Circle is held" with a labelled acts-and-intervals run, The Living Year Circles with the Pulse of Life feature, groups by size.
+- Phone previews: Conversations https://claude.ai/artifact/9R9rSkv6dw9jF8GYXKxcZa (v2), programme https://claude.ai/artifact/Mr7tobXNf6escfHDEAdqyZ (v9). Rebuild with the scratch `standalone_any.py` pattern (inline assets; map `/conversations/#held` to the preview link).
+- Still open: The Living Year page's own Circles section repeats the seat explanation; shorten it to point at `/conversations/#held` before publishing.

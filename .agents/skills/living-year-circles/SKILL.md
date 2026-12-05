@@ -12,6 +12,15 @@ briefly in the open seat and then return to listening. Keep the open seat out
 of the ticket inventory. Ana chose the name "the open seat" on 5 December 2026;
 use it everywhere on the site. Outside sources call it the open chair.
 
+Two styles of Circle (Ana, 5 December 2026). The **Witnessed Circle** is the
+two-ring style above; every Living Year Circle is held this way. The **Open
+Circle** is one ring, completely open: a hand goes up, the host invites, and
+one voice speaks at a time (the Mother Spirit circle is held this way, but the
+site does not link it). A group booking takes either style by size: a small
+group as an Open Circle, a larger one as a Witnessed Circle. Both live on
+Conversations & Circles (`/conversations/#circles`, `#held`); there is no
+separate Circles page.
+
 Use the [private pilot research note](../../../Components/the-vessel/90-ops/agent-reports/living-year-circles-2026-12-05/001_circle-format-and-pricing.md)
 for source background and the proposed launch prices. Use the latest prices and
 capacity Ana has given.

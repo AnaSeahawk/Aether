@@ -1,0 +1,34 @@
+# Handover: The Pulse of Life, going live (written 5 December 2026, evening)
+
+For a fresh session. Ana is home, signed in to PayPal and to her **second Cal.com account** (`cal.com/anaseahawk-circles`) in her own Chrome. The job: open both seats for The Pulse of Life, then publish the website changes and send the letter. Fuller history: `handover/2026-12-05-pulse-of-life.md`.
+
+Load first: `circle-booking`, `living-year-circles`, `browser-work` (and its `sites/cal.md`), `curator`. Ana's rules: a task is her yes to every click; still ask before sending to others, money, deletes, terms. She never runs a CLI. Passwords, PayPal keys and codes are typed only by Ana.
+
+## The Circle
+
+The Pulse of Life, Monday 21 December 2026, 14:30–16:30 CST (America/Mexico_City), a **Witnessed Circle** hosted by Ana with **Li Goldragon**, astrologer and guest speaker. Six speaking seats in all (Ana and Li hold two), so **4 open to book at US$10**; listening seats **US$5**; the open seat is never booked. Google Meet room: `https://meet.google.com/pqw-mjnd-xtf` (event in Ana's primary Google Calendar).
+
+## Done
+
+- **Speaking seat** on the main account: event type **8186216**, `https://cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking`, hidden, 4 seats, schedule 2729309, `slotInterval` 30, booking window 21 Dec only, location = the Meet link, writes to "Circles · Speaking Seats". API shows 21 Dec 14:30, 4 of 4 open. **PayPal is NOT on yet: it books free.**
+- **Website** (`Components/website`, all commits local, nothing pushed; last `096341a`):
+  - Conversations & Circles: booking first (with the Ana/You call picture), then subjects in order Living as Art, Place Readings, A Website of One's Own; then Circles in two styles: **Open Circle** (ring of eight; poster of Ana, Megan, Fiona linking to circle.mother-spirit.com) and **Witnessed Circle** (two-ring diagram; poster of Ana and Li linking to the programme); "How a Witnessed Circle is held" (`#held`) with a labelled acts-and-intervals run; The Living Year Circles; groups choose a style by size.
+  - Programme (`The-Living-Year/pulse-of-life/programme.md`, build `python3 tools/pulse-of-life/build.py`): evening only, Li as astrologer, no next-Circle dates; a "This evening" box at the top and a "Take a seat" box at the end, each with Ana and Li's photo and two buttons. The listening button is the placeholder `#book-listening` in **two places**.
+- Phone previews (private artifacts): Conversations `https://claude.ai/artifact/9R9rSkv6dw9jF8GYXKxcZa` (v8), programme `https://claude.ai/artifact/Mr7tobXNf6escfHDEAdqyZ` (v11). Rebuilt from the local pages with a scratch script that inlines all CSS and images.
+
+## Giving the agent access
+
+- **Cal.com MCP** (main account) may need signing in again: if its tools ask for authorization, Ana runs `/mcp` in the app and signs in. It reaches the main account only.
+- **The second Cal.com account and PayPal are edited in Ana's Chrome** through Claude in Chrome. Ana connects it from the Claude side panel of the extension (puzzle-piece icon → Claude → sign in). On 5 Dec it was not connected. The built-in browser pane fails Cal.com's Cloudflare check.
+
+## Next, in order
+
+1. **PayPal on the speaking seat** (main account, Chrome): event 8186216 → Apps → PayPal on, US$10, collect on booking. The API cannot set payment. Check afterwards with `get_event_types` that `metadata.apps.paypal` shows price 1000.
+2. **PayPal on the second account**: Ana creates a Live REST app at developer.paypal.com (same PayPal account as the main), then in the second Cal.com account installs PayPal and pastes her Client ID and Secret herself.
+3. **Listening cap**: ask Ana (it was 100 earlier).
+4. **Listening seat** on the second account (Chrome): title `The Pulse of Life · Listening seat`, slug `pulse-of-life-2026-12-21-listening`, 120 min, seats on with the cap, show seats left, hide attendees, hidden from profile, one-day schedule 14:30–16:30 America/Mexico_City (weekly Monday slot + 21 Dec override), slot interval 30 min, booking window 21 Dec only, location = the Meet link, PayPal US$5 on booking, **Hide organizer's email ON**, name Ana Seahawk. Check with `get_availability` (username `anaseahawk-circles`, that slug): 21 Dec 14:30 with the full count.
+5. Wire the listening link into `programme.md` (both `#book-listening`), rebuild, commit.
+6. Shorten The Living Year page's Circles section (it repeats the seat explanation) to a line pointing to `/conversations/#held`.
+7. Show Ana the refreshed previews. On her **"publish"**: push the website; never request a new `?v=` CSS URL before the page using it is live. Check the live pages on a phone width. Link the programme from The Living Year calendar and the home page "Next on the calendar".
+8. **The letter** (Kit, to all Soli Lunar Guide subscribers): just the news. The guide PDF and guide page link; the Women's Shivambu Circle (Friday 11 December, with Fiona and Megan, circle.mother-spirit.com); The Pulse of Life with the programme link and booking. Show Ana the full draft and send only on her yes. Routes: `.claude/skills/browser-work/sites/kit.md`.
+9. Then the guide PDF, printed from the live guide page.

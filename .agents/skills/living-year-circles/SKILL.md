@@ -18,13 +18,12 @@ Use the Circle booking workflow for date, checkout, and platform setup.
 
 ## Plan and hold the Circle
 
-- Count invited speakers and any hosts taking speaking seats within the six
-  seats in the inner circle. Count a host who is only facilitating separately.
-  Set the number of speaking seats available to reserve by subtracting the
-  seats already held for guests and speaking hosts. The seventh chair is the
-  open chair. On the general Circle page, explain that guest speakers and
-  speaking hosts occupy seats. On each event listing, give the number available
-  to reserve for that gathering.
+- The inner circle has six speaking seats total. Every host and invited speaker
+  occupies one of them. The remaining seats are available to reserve. A solo
+  host leaves five seats, and two hosts or a solo host with one invited speaker
+  leave four. The seventh chair is the open chair. On the general Circle page,
+  state the six-seat total and who counts toward it. On each event listing,
+  give the number available to reserve for that gathering.
 - Give both seats the same event, time, and room. Describe the listening seat
   on its own terms. Explain the open chair separately as a brief invitation
   from the host, subject to available time.

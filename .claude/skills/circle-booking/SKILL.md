@@ -42,12 +42,20 @@ For each seat, make one event with the same title, words and length:
 - **Hidden from the profile.** People arrive from the website, not the
   Cal.com profile.
 - **One hour only:** a booking window of that one date (range type), and an
-  availability schedule that opens only that hour, made as a date override.
-- **Payment:** PayPal at that seat's price, paid on booking.
+  availability schedule that opens only that hour (a weekly slot on that
+  weekday plus a date override). Set `slotInterval` to 30: a two-hour event
+  otherwise steps in two-hour slots from midnight, and a start such as 14:30
+  never appears.
+- **Payment:** PayPal at that seat's price, paid on booking. The API cannot
+  set payment; turn it on in the Cal.com web app (event → Apps → PayPal).
 - **Same video link** in both, so speakers and listeners meet in one room.
-  Ana chooses the room (Zoom or Google Meet); a fixed link is simplest.
-- **Same thank-you:** set the success redirect of both to the Circle's page
-  on anaseahawk.com, so every booker lands in the same place.
+  Ana uses Google Meet: make the Circle's event in her primary Google
+  Calendar with a Meet link (see the Gmail access memory), then set that link
+  as each seat's location. The MCP's `update_event_type` rejects locations;
+  `call_api_operation` with `EventTypesController_2026_06_12_updateEventType`
+  and `{"type":"link","link":…,"public":false}` works.
+- **Thank-you page:** Cal.com's own. A success redirect needs a paid team
+  plan (refused 5 Dec 2026).
 - **Second account only:** turn on *Hide organizer's email* on every event.
 
 Then book nothing. Check both events through the MCP (`get_availability` for

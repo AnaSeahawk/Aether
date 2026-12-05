@@ -6,25 +6,27 @@ description: Design and evaluate The Living Year Circles with speaking seats, li
 # The Living Year Circles
 
 A Circle is one gathering with two ways to take part. A speaking seat reserves
-time in the inner conversation. A listening seat offers the full gathering in
-the listening circle. The open chair lets a listener contribute for a turn and
-then return. Keep the open chair out of the ticket inventory. Count the host
-separately from the participant seats.
+time in the inner conversation. A listening seat is for listening throughout
+the gathering. The host can invite a listener who raises their hand to speak
+briefly in the open chair and then return to listening. Keep the open chair out
+of the ticket inventory. Count the host separately from the participant seats.
 
-Read the [private pilot research note](../../../Components/the-vessel/90-ops/agent-reports/living-year-circles-2026-12-05/001_circle-format-and-pricing.md)
-when working on Ana's launch. Use the latest prices and capacity Ana has given.
+Use the [private pilot research note](../../../Components/the-vessel/90-ops/agent-reports/living-year-circles-2026-12-05/001_circle-format-and-pricing.md)
+for source background and the proposed launch prices. Use the latest prices and
+capacity Ana has given.
 Use the Circle booking workflow for date, checkout, and platform setup.
 
 ## Plan and hold the Circle
 
-- Give both seats the same event, time, and room. Describe the full experience
-  of listening and the specific speaking time that a reservation holds. The
-  open chair is an optional, time-limited opportunity shared by listeners.
-- Start with the reserved speakers. Offer each a turn and the option to pass.
-  Introduce the open chair at the beginning and invite guests at a stated point
-  after that first round. Invite one guest at a time and reopen the chair when
-  they return. The host can take a queue, with first turns ahead of repeats.
-  A raised hand or private message can serve as the chair in an online room.
+- Give both seats the same event, time, and room. Describe the listening seat
+  on its own terms. Explain the open chair separately as a brief invitation
+  from the host, subject to available time.
+- Hold the opening round, including introductions, for the reserved speakers.
+  Offer each a turn and the option to pass. Listeners can raise their hand to be
+  considered for the open chair. The host chooses whom to invite, one person at
+  a time, as time allows. Reopen the chair when a guest returns to listening.
+  Online, welcome written questions in chat and ask people to start messages
+  with `QUESTION` so the host can spot them.
 - Decide the listener cap and guest-turn budget together. Budget the promised
   turns, transitions, and closing before setting the cap. Give speakers enough
   information about the listening circle to choose what they share.

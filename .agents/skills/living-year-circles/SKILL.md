@@ -9,7 +9,7 @@ A Circle is one gathering with two ways to take part. A speaking seat reserves
 time in the inner conversation. A listening seat is for listening throughout
 the gathering. The host can invite a listener who raises their hand to speak
 briefly in the open chair and then return to listening. Keep the open chair out
-of the ticket inventory. Count the host separately from the participant seats.
+of the ticket inventory.
 
 Use the [private pilot research note](../../../Components/the-vessel/90-ops/agent-reports/living-year-circles-2026-12-05/001_circle-format-and-pricing.md)
 for source background and the proposed launch prices. Use the latest prices and
@@ -18,6 +18,13 @@ Use the Circle booking workflow for date, checkout, and platform setup.
 
 ## Plan and hold the Circle
 
+- Count invited speakers and any hosts taking speaking seats within the six
+  seats in the inner circle. Count a host who is only facilitating separately.
+  Set the number of speaking seats available to reserve by subtracting the
+  seats already held for guests and speaking hosts. The seventh chair is the
+  open chair. On the general Circle page, explain that guest speakers and
+  speaking hosts occupy seats. On each event listing, give the number available
+  to reserve for that gathering.
 - Give both seats the same event, time, and room. Describe the listening seat
   on its own terms. Explain the open chair separately as a brief invitation
   from the host, subject to available time.

@@ -70,3 +70,14 @@ Waiting for Ana, back in the office:
 - Conversations & Circles rebuilt (website `b787020`, local): booking first, then subjects, then the two styles side by side (ring-of-eight image; new two-ring diagram), "How a Witnessed Circle is held" with a labelled acts-and-intervals run, The Living Year Circles with the Pulse of Life feature, groups by size.
 - Phone previews: Conversations https://claude.ai/artifact/9R9rSkv6dw9jF8GYXKxcZa (v2), programme https://claude.ai/artifact/Mr7tobXNf6escfHDEAdqyZ (v9). Rebuild with the scratch `standalone_any.py` pattern (inline assets; map `/conversations/#held` to the preview link).
 - Still open: The Living Year page's own Circles section repeats the seat explanation; shorten it to point at `/conversations/#held` before publishing.
+
+## Late 5 December: posters, and the plan for going live
+
+- Conversations & Circles (website `2f22018`, local): the Ana/You call picture is back over the booking; under the Open Circle, the Shivambu hosts poster (Ana, Megan, Fiona) links to circle.mother-spirit.com; under the Witnessed Circle, Ana's new Pulse of Life poster of Ana and Li (`assets/pulse-of-life/hosts.webp`) links to the programme. The old watercolour feature card left the page. Programme ends with a "Take a seat" box.
+- Previews: Conversations v5, programme v10. The scratch `standalone_any.py` now inlines images from any site folder.
+- **Ana's decision: nothing goes live until both seats are ready.** In one sitting when she is home:
+  1. Ana connects Claude in Chrome; agent turns on PayPal (US$10, on booking) for event 8186216.
+  2. Ana installs PayPal on the second Cal.com account (her Client ID and Secret).
+  3. Ana gives the listening cap; agent creates the listening seat on the second account (same title pattern, Meet `https://meet.google.com/pqw-mjnd-xtf`, Hide organizer's email, US$5, slotInterval 30), then replaces `#book-listening` in `programme.md` (two places) with its link and rebuilds.
+  4. Shorten The Living Year page's Circles section to point at `/conversations/#held`.
+  5. Ana says "publish": push the website, link from The Living Year calendar and home page, then the letter.

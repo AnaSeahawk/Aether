@@ -44,3 +44,21 @@ Load first: the `living-year-circles` skill (seat rules, updated 5 Dec), `circle
 4. Ana's "publish": push website, link from The Living Year calendar, Conversations & Circles and the home page "Next on the calendar".
 5. Draft the letter in Kit (broadcast to all subscribers), show Ana, send on her yes. Kit needs Ana signed in to app.kit.com (routes: `.claude/skills/browser-work/sites/kit.md`); also replace the guide form's confirmation-email PDF and add the guide-page link.
 6. Then the guide PDF.
+
+## Later on 5 December: where it stands now
+
+Settled with Ana:
+- **"The open seat"**, everywhere (skill updated). The host invites a listener who raises a hand, one at a time, as time allows.
+- **"How a Circle is held"** lives on Conversations & Circles (`/conversations/#held`). Written and committed in the website repo (`00e0a5b`); that page now also features The Pulse of Life and says "The first: 21 December, at the winter gate."
+- **Programme trimmed** to the evening, with a "This evening" box (date, Li's line, four speaking seats, US$10 / US$5, two buttons, "How a Circle is held →"). Li's line is drafted from what the site already says; **Ana to check it with Li.**
+- **Two Cal.com accounts after all:** speaking seat on the main account, listening seat on the second (`anaseahawk-circles`), which still needs PayPal.
+
+Done:
+- **Speaking seat** (main account): event type 8186216, `cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking`, hidden, 4 seats, schedule 2729309, slotInterval 30, one-day window. API shows 21 Dec 14:30 CST, 4 of 4 open. Writes to Circles · Speaking Seats.
+- **Google Meet room:** event "The Pulse of Life · A Circle of The Living Year" in Ana's primary Google Calendar, 21 Dec 14:30–16:30, Meet `https://meet.google.com/pqw-mjnd-xtf`. Set as the speaking seat's location; use the same link for the listening seat.
+- Programme's speaking button wired to that page (website `35fc183`). Website commits are **local only**; nothing pushed.
+
+Waiting for Ana, back in the office:
+1. **PayPal on the speaking seat**: US$10, on booking. API can't set it; needs Claude in Chrome connected (it wasn't), then the Apps tab of event 8186216. Until then the seat books free, but it's hidden and unlinked.
+2. **PayPal on the second account**: Ana creates a Live REST app at developer.paypal.com (same PayPal account), installs PayPal in the second Cal.com account with its Client ID and Secret. Her keys, entered by her.
+3. Then: the **listening seat** on the second account via Chrome (same title pattern, Meet link, Hide organizer's email, US$5), **listening cap** from Ana (was 100), wire the button, then her "publish", the links, the letter.

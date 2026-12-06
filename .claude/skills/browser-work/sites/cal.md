@@ -19,3 +19,4 @@
 - **Time fields on schedules** are text inputs: select all, type `2:30pm`, Tab.
 - **PayPal setup:** `app.cal.com/apps/paypal` → Install app → `/apps/paypal/setup` asks for Client ID and Secret key (Ana types them).
 - **Permission:** a helper's create/save clicks on Cal.com were refused (5 Dec 2026); the main agent does Cal.com edits itself.
+- **API key capture (5 Dec 2026):** the create dialog offers 7, 30, 90 or 365 days, no "never". Create with 365, copy, store, then `tools/calcom --account … refresh-key` swaps it for a never-expiring key without printing it. The Copy button reports success but leaves the Wayland clipboard empty unless the Chrome window holds niri focus: `niri msg action focus-window --id <chrome>` first, then restore focus.

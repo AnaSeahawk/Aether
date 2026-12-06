@@ -14,6 +14,8 @@ Commands:
     slots <eventTypeId> <start> <end> [timeZone]
                                          open slots, dates YYYY-MM-DD
     api <METHOD> <path> ['<json>']       any v2 call, e.g. api GET /v2/bookings
+    refresh-key                          swap the stored key for a new never-expiring
+                                         one (the old key stops working)
 
 The API key for each account lives in gopass (cal.com/api-key-main,
 cal.com/api-key-circles). It is read into this process only: never printed,
@@ -47,10 +49,8 @@ def die(msg, code=2):
 
 
 def api_key(account):
-    env = dict(os.environ)
-    env["PATH"] = os.path.expanduser("~/.nix-profile/bin") + ":/run/current-system/sw/bin:" + env.get("PATH", "")
     try:
-        out = subprocess.run(["gopass", "show", "-o", KEYS[account]], capture_output=True, env=env, timeout=60)
+        out = subprocess.run(["gopass", "show", "-o", KEYS[account]], capture_output=True, env=gopass_env(), timeout=60)
     except Exception:
         die(f"could not run gopass for {KEYS[account]}")
     if out.returncode != 0 or not out.stdout.strip():
@@ -62,7 +62,9 @@ def call(account, method, path, body=None, query=None):
     url = BASE + path
     if query:
         url += "?" + urllib.parse.urlencode(query)
-    headers = {"Authorization": "Bearer " + api_key(account), "Content-Type": "application/json"}
+    # Cloudflare refuses urllib's default User-Agent (error 1010)
+    headers = {"Authorization": "Bearer " + api_key(account), "Content-Type": "application/json",
+               "User-Agent": "calcom-cli/1.0"}
     for prefix, version in VERSIONS:
         if path.startswith(prefix):
             headers["cal-api-version"] = version
@@ -76,6 +78,26 @@ def call(account, method, path, body=None, query=None):
         print(e.read().decode(), file=sys.stderr)
         die(f"HTTP {e.code} on {method.upper()} {path}", 1)
     return json.loads(text) if text else {}
+
+
+def gopass_env():
+    env = dict(os.environ)
+    env["PATH"] = os.path.expanduser("~/.nix-profile/bin") + ":/run/current-system/sw/bin:" + env.get("PATH", "")
+    return env
+
+
+def refresh_key(account):
+    """The reply carries the new key, so it goes straight to gopass and is never printed."""
+    res = call(account, "POST", "/v2/api-keys/refresh", {"apiKeyNeverExpires": True})
+    key = (res.get("data") or {}).get("apiKey")
+    if not key:
+        die("refresh gave no key; check the account's API keys page", 1)
+    for _ in range(3):
+        done = subprocess.run(["gopass", "insert", "-f", KEYS[account]], input=key.encode(),
+                              capture_output=True, env=gopass_env(), timeout=60)
+        if done.returncode == 0:
+            return {"status": res.get("status"), "stored": KEYS[account]}
+    die(f"new key could not be stored at {KEYS[account]}; make a new one in the web app", 1)
 
 
 def body_arg(s):
@@ -121,6 +143,8 @@ def main(argv):
         if len(args) == 4:
             q["timeZone"] = args[3]
         out = call(account, "GET", "/v2/slots", query=q)
+    elif cmd == "refresh-key" and not args:
+        out = refresh_key(account)
     elif cmd == "api" and len(args) in (2, 3):
         path, query = args[1], None
         if "?" in path:

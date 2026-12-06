@@ -28,7 +28,7 @@ gopass (`cal.com/api-key-main`, `cal.com/api-key-circles`); the tool reads it
 itself, so it never appears in output or on a command line. Run
 `tools/calcom` with no arguments for its commands: `event-types`,
 `event-type <id>`, `update-event-type <id> '<json>'`, `schedules`,
-`update-schedule`, `slots`, and `api <METHOD> <path> [json]` for anything else
+`update-schedule`, `slots`, `refresh-key`, and `api <METHOD> <path> [json]` for anything else
 (bookings, `POST /v2/event-types`, `POST /v2/schedules`).
 
 Field names for `update-event-type`: `title`, `seats`
@@ -36,6 +36,10 @@ Field names for `update-event-type`: `title`, `seats`
 `scheduleId`, `bookingWindow` (`[{"type":"range","value":["YYYY-MM-DD","YYYY-MM-DD"]}]`),
 `slotInterval`, `locations` (`[{"type":"link","link":…,"public":false}]`),
 `hidden`, `hideOrganizerEmail`.
+
+**Keys:** the main account's key (`aether-agent`, never expires) exists and
+was tested on 5 Dec 2026: reads, slots, and a reverted title edit. The second
+account's key is not made yet.
 
 The browser is the last resort (see `.claude/skills/browser-work/sites/cal.md`):
 only for what the API can't do, such as PayPal on an event.

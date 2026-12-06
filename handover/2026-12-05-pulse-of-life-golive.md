@@ -52,3 +52,11 @@ Still to do: **step 8, the letter** (show Ana the full draft; send only on her y
 - **Sent to Li** (5 Dec, from Ana's Gmail, Ana's approval in chat): Email Routing for letters@ and contact@ → anaseahawk@gmail.com, DMARC `v=DMARC1; p=none;`, and Kit's own records to follow (or an invite with DNS access).
 - **Next:** read Kit's sending-domain records (app.kit.com → Settings → Domains, in Ana's Chrome) and send them to Li in a short note; confirm Cloudflare's destination-verification email when it arrives; then set letters@anaseahawk.com as Kit's from address.
 - **Newsletter draft** shown to Ana in chat (subject "Two Circles before the winter gate"). Open: whether the A5 PDF goes in this letter or at the new moon as the guide page promises.
+
+## 6 December 2026: Athena (Li's assistant) and Kit's records
+
+- Athena Goldragon (athenagoldragon@gmail.com), Li's assistant, turned on Cloudflare Email Routing for anaseahawk.com and mother-spirit.com, added DMARC `p=none`, and sent Ana a Cloudflare invite (DNS of both domains only; not accepted, not needed).
+- Ana's routing destination anaseahawk@gmail.com is **verified** (Cloudflare link opened in Ana's Chrome). Athena now forwards letters@ and contact@.
+- Kit → Settings → Email → "Set up your Verified Sending Domain" started for anaseahawk.com. Records: CNAME `ckespa` → `spf.dm-d6f40ab892355503.sg1.convertkit.com`; CNAME `cka._domainkey` → `dkim.dm-87e3f9f79373c05e.sg1.convertkit.com`; CNAME `cka2._domainkey` → `dkim2.dm-96bfaab8b79ceb50.sg1.convertkit.com`; TXT `_dmarc` already in place.
+- Sent to Athena by reply (Ana's yes in chat), asking for DNS-only CNAMEs.
+- **Next:** when Athena confirms, press Validate in Kit's dialog, add letters@anaseahawk.com as from address and make it default. The letter goes on 8 December (new moon), the A5 PDF at the new moon as the guide promises.

@@ -63,6 +63,10 @@ has both:
   `.ev-book--listen` listening seat), and the Conversations booking cards end
   in "Book ↗". All of these are Register.
 
+Cloudflare keeps `shape-v1.css` for up to four hours. When it changes, raise
+the `?v=` on its `<link>` in each page that needs the change, or visitors see
+the old buttons until the cache expires.
+
 ## circle.mother-spirit.com
 
 `AnaSeahawk/womens-shivambu-circle` already follows the pattern: a filled

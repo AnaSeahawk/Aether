@@ -45,3 +45,10 @@ Steps 1–7 done. Both seats take PayPal and the website is live (website `2ccde
 - Not yet tested: a real paid booking on either seat.
 
 Still to do: **step 8, the letter** (show Ana the full draft; send only on her yes), then **step 9, the guide PDF** from the live guide page.
+
+## Later still: email deliverability and the letter
+
+- anaseahawk.com and mother-spirit.com have **no mail DNS** (no MX, SPF, DKIM, DMARC; checked over DNS-over-HTTPS). Li never sent the Cloudflare invite; he makes DNS changes himself.
+- **Sent to Li** (5 Dec, from Ana's Gmail, Ana's approval in chat): Email Routing for letters@ and contact@ → anaseahawk@gmail.com, DMARC `v=DMARC1; p=none;`, and Kit's own records to follow (or an invite with DNS access).
+- **Next:** read Kit's sending-domain records (app.kit.com → Settings → Domains, in Ana's Chrome) and send them to Li in a short note; confirm Cloudflare's destination-verification email when it arrives; then set letters@anaseahawk.com as Kit's from address.
+- **Newsletter draft** shown to Ana in chat (subject "Two Circles before the winter gate"). Open: whether the A5 PDF goes in this letter or at the new moon as the guide page promises.

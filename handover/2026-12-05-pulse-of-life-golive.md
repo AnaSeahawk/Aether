@@ -66,3 +66,11 @@ Still to do: **step 8, the letter** (show Ana the full draft; send only on her y
 - **Scheduled, 6 Dec:** broadcast 27485894 goes to all 12 subscribers on **Monday 7 Dec, 10:00 EST (15:00 UT)**, Ana's choice. Letter now says the A5 edition comes with it "a little before the new moon", and adds: a letter each new moon, short notes between when a Circle or call is set at short notice; a free Mother Spirit call is already planned before the next new moon.
 - Kit form 10224590: after confirming, redirects to the PDF on anaseahawk.com (was an older uploaded PDF); welcome email's last line adds the short notes between new moons. Saved & published.
 - Website `5fdfdd1` (local, **not pushed**): sign-up wording on home, guide page (via build.py) and The Living Year: the guide arrives as a welcome; letter each new moon, short notes between. Waits for Ana's "publish".
+
+## Mother Spirit Open Circle, 13 Dec 2026 (set up 6 Dec)
+
+- *The Wisdom We Gather Along the Way*, Sunday 13 Dec, 17:00–18:30 UT (11:00 Mexico City), hosted by Ana Seahawk, free (dāna).
+- Cal.com main: event 8192992, slug `mother-spirit-open-circle-2026-12-13`, 27 seats, hidden, schedule 2731396, booking window 13 Dec, location = the Meet link (private).
+- Google Calendar primary: event `70ef19ubu109esjgp7onpr2gd4`, marked Free (transparent) so it does not hide the Cal.com hour.
+- Live: mother-spirit.com/gatherings/open-circle/ (mother-spirit-webpage df872f4), Gatherings card; anaseahawk.com Conversations card + Women's Circle date (website 5706397).
+- Still to do once Chrome is reconnected: Kit broadcast 27485894 → "Three Circles before the winter gate" (order Women's, Open, Pulse; hosts named in full; ~240px photos; drop "One is already planned…"), test to Ana; Cal.com workflow reminders 24 h and 1 h (API refuses personal workflows).

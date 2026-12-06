@@ -69,6 +69,7 @@ Capability workflows any role may load when the task involves that tooling:
 |---|---|---|---|---|
 | `video` | ChatCut video editing, fresh transcription, captions, exports, and review | active | original | 2026-11-28 |
 | `website-image-style` | website thumbnails, destination emblems and at-a-glance illustrations | active | original | 2026-11-27 |
+| `action-buttons` | any invitation to a Circle, call or booking: filled Register (to booking) vs outlined Details (to the gathering page) | active | original (Ana, 2026-12-06) | 2026-12-06 |
 | `water-of-life` | intake, retelling, and stewardship for The Water of Life cooperative archive | active | original | 2026-11-07 |
 | `solar-journal` | Solar Journal entries, AM dating, and Living Year design | active | original | 2026-09-28 |
 | `phoenix-calculator` | Phoenix zodiacal point calculation and AM year assignment | active | original | 2026-09-28 |

@@ -9,6 +9,14 @@ Ana's standing preference (2026-11-21): the main conversation decides, a helper
 clicks. Screenshots and page dumps stay in the helper's context, not the main
 one.
 
+## The browser comes last
+
+Before any browser work, find the service's other interfaces (MCP, API, CLI,
+SDK) and get one working, even if it must first be installed or connected. The
+browser may fetch the token that interface needs, and nothing more. Use the
+browser for the work itself only when no other interface can do it (for
+example, Cal.com payment apps), and say which interface was checked.
+
 ## Ana's standing approval
 
 Ana (2026-11-21): a task she gives is her yes to every click that task needs,

@@ -37,9 +37,8 @@ Field names for `update-event-type`: `title`, `seats`
 `slotInterval`, `locations` (`[{"type":"link","link":…,"public":false}]`),
 `hidden`, `hideOrganizerEmail`.
 
-**Keys:** the main account's key (`aether-agent`, never expires) exists and
-was tested on 5 Dec 2026: reads, slots, and a reverted title edit. The second
-account's key is not made yet.
+**Keys:** both accounts have an `aether-agent` key that never expires, tested
+on 5 Dec 2026: event types, schedules, slots, and a reverted title edit.
 
 The browser is the last resort (see `.claude/skills/browser-work/sites/cal.md`):
 only for what the API can't do, such as PayPal on an event.
@@ -96,5 +95,6 @@ photo, brand colour and bio. Confirmation emails then come from the same name.
   enter), to the same PayPal account as the main one.
 - Share Circles · Listening Seats with the second account, and connect its
   Google Calendar to write only there.
-- The second account's photo and brand colour to match the main one.
+- The second account's brand colour to match the main one (the photo matches
+  since 5 Dec 2026).
 - The first real date: Ana picks the Circle, the date, and the two prices.

@@ -49,14 +49,25 @@ phones holding the old file fetch the new one.
 
 ## anaseahawk.com
 
-- Register exists: `.ev-book` pills on the Pulse of Life page
-  (`The-Living-Year/pulse-of-life/programme-v1.css`), oxblood for a speaking
-  seat, `.ev-book--listen` plum for a listening seat. The Conversations page
-  booking cards end in "Book ↗".
-- Details is not yet a button there: the Circle poster cards on
-  `conversations/` end in an italic "Details and registration →" line.
-  Bring them to an outlined pill in the site's own palette when the site is
-  next tended, and record the class here.
+Built 6 Dec 2026 at the end of `shape-v1.css`, so every page that loads it
+has both:
+
+- Details: `.btn-details`, an outlined gold pill with a soft gold tint, text
+  a deeper gold for contrast; fills gold on hover. On a card that is itself
+  the link, put the class on the closing span:
+  `<i class="btn-details">Details and registration →</i>` (Conversations
+  poster cards), `<span class="now-card__go btn-details">…</span>` (The
+  Living Year cards).
+- Register: `.btn-register`, a filled oxblood pill. The Pulse of Life page
+  keeps its own filled `.ev-book` pills (oxblood speaking seat, plum
+  `.ev-book--listen` listening seat), and the Conversations booking cards end
+  in "Book ↗". All of these are Register.
+
+## circle.mother-spirit.com
+
+`AnaSeahawk/womens-shivambu-circle` already follows the pattern: a filled
+`.button` "Register" to the booking page, and an outlined `.button.ghost`
+"What to expect" to the `before/` page.
 
 ## Letters (Kit)
 

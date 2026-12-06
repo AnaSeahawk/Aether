@@ -89,12 +89,17 @@ price, and a button. Each button opens that seat's Cal.com page.
 Keep the two Cal.com accounts looking the same: name **Ana Seahawk**, the same
 photo, brand colour and bio. Confirmation emails then come from the same name.
 
-## Still to set up (as of 27 Nov 2026)
+## Set up so far (checked 5 Dec 2026)
 
-- PayPal on the second account. Ana connects it herself (its keys are hers to
-  enter), to the same PayPal account as the main one.
+- PayPal is connected on both accounts and on for both Pulse of Life seats
+  (speaking 10 USD on main, listening 5 USD on the second, paid on booking).
+  For each new date, turning it on per seat is still a web-app step.
+- The second account's photo matches the main one. Ana's Google Meet is the
+  default video app on main.
+- The first real date exists: The Pulse of Life, 21 Dec 2026, both seats.
+
+## Still to check
+
 - Share Circles · Listening Seats with the second account, and connect its
-  Google Calendar to write only there.
-- The second account's brand colour to match the main one (the photo matches
-  since 5 Dec 2026).
-- The first real date: Ana picks the Circle, the date, and the two prices.
+  Google Calendar to write only there (not checked 5 Dec).
+- The second account's brand colour to match the main one (not checked 5 Dec).

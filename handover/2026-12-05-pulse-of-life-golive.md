@@ -32,3 +32,16 @@ The Pulse of Life, Monday 21 December 2026, 14:30–16:30 CST (America/Mexico_Ci
 7. Show Ana the refreshed previews. On her **"publish"**: push the website; never request a new `?v=` CSS URL before the page using it is live. Check the live pages on a phone width. Link the programme from The Living Year calendar and the home page "Next on the calendar".
 8. **The letter** (Kit, to all Soli Lunar Guide subscribers): just the news. The guide PDF and guide page link; the Women's Shivambu Circle (Friday 11 December, with Fiona and Megan, circle.mother-spirit.com); The Pulse of Life with the programme link and booking. Show Ana the full draft and send only on her yes. Routes: `.claude/skills/browser-work/sites/kit.md`.
 9. Then the guide PDF, printed from the live guide page.
+
+## Update, 5 December 2026, late evening: LIVE
+
+Steps 1–7 done. Both seats take PayPal and the website is live (website `2ccde5e`, batch `PUBLISH_BATCH_2026-12-05-pulse-of-life.md`).
+
+- Speaking seat, main account: event 8186216, PayPal US$10 on booking (`metadata.apps.paypal.price` 1000), 4 of 4 open.
+- Listening seat, second account: event **8187335**, `cal.com/anaseahawk-circles/pulse-of-life-2026-12-21-listening`, schedule 2729634 "Pulse of Life 21 Dec", 100 seats, PayPal US$5 on booking (new Live REST app "Cal.com Circles"; Ana entered the keys), hidden, Hide organizer's email on, 100 of 100 open.
+- The Meet event in Ana's primary calendar was busy and hid the speaking seat; it is now marked Free (no guests notified). Rule added to `circle-booking`.
+- Chrome is now signed in to the **main** Cal.com account.
+- Live: the programme's seat buttons go to both pages; The Living Year has the Pulse of Life card and the shortened Circles section; the home page lists it under "Next on the calendar". Checked at 375px.
+- Not yet tested: a real paid booking on either seat.
+
+Still to do: **step 8, the letter** (show Ana the full draft; send only on her yes), then **step 9, the guide PDF** from the live guide page.

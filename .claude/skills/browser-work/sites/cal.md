@@ -1,6 +1,6 @@
 # Cal.com
 
-**Use the Cal.com MCP first** (claude.ai connector, connected 27 Nov 2026): event types, availability, bookings and cancellations all go through it. The browser is for anything it cannot do.
+**Use `tools/calcom` first** (Cal.com API v2, both accounts, `--account main|circles`; keys in gopass `cal.com/api-key-main` and `cal.com/api-key-circles`): event types, schedules, availability, bookings and cancellations all go through it. See `.claude/skills/circle-booking/SKILL.md`. The browser is only for what the API can't do: PayPal on an event, PayPal app setup, and creating an API key (Settings → Developer → API keys, copied straight into gopass, never shown).
 
 - **Sign-in:** Ana's own Chrome (Claude in Chrome). The built-in browser pane has no Cal.com or Google session.
 - **Event types** live at `app.cal.com/links` (not /event-types). Seats are under the "Payments & Seats" tab.
@@ -12,7 +12,6 @@
 - **Check results** through Google Calendar (the GOA token): each test event writes to its own Circles calendar.
 - **Isolated availability** (`useIsolatedAvailability`) is refused by the API with 403: "only available to organizations with at least 15 members" (checked 27 Nov 2026).
 - **Two-seat answer (27 Nov 2026): a second host account works.** `cal.com/anaseahawk-circles` (display name Ana Seahawk; signed up under Ana's other Gmail, which stays out of this repo) holds the listening seats. Tested through the MCP: a speaking booking on `anaseahawk` left the listening slot on `anaseahawk-circles` fully open, and a listening booking left the speaking slot untouched. Test bookings cancelled.
-- The MCP is signed in to the main account only. It can read availability and book or cancel on the second account (as a guest), but editing the second account's events goes through Chrome, where Ana signs in to it.
 - **Second account must keep "Hide organizer's email" on every event**, or bookers see the private address. Its Google sign-up also brought in the private name, which was changed to Ana Seahawk.
 - Cloudflare's human check fails in the built-in browser pane; sign-ups go in Chrome.
 - **Event settings routes (new layout, Dec 2026):** `app.cal.com/links/<short-uuid>?tabName=` `setup`, `availability`, `limits` (notice, slot interval, future-bookings date range), `payment` (paid booking, seats), `privacy` (Hide organizer's email, requires confirmation), `apps`. The "Search link settings" button finds any setting by name. Hidden-from-profile is the switch on the event's row in `/links` (on = shown).

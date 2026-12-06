@@ -13,19 +13,32 @@ same host, so the two seats can't share a time there. The answer, tested on
 
 | Seat | Cal.com account | Reached by | Google calendar |
 |---|---|---|---|
-| Speaking | `cal.com/anaseahawk` (main) | the Cal.com MCP | Circles · Speaking Seats |
-| Listening | `cal.com/anaseahawk-circles` (second) | Ana's Chrome, signed in to the second account | Circles · Listening Seats (to be shared with the second account) |
+| Speaking | `cal.com/anaseahawk` (main) | `tools/calcom --account main` | Circles · Speaking Seats |
+| Listening | `cal.com/anaseahawk-circles` (second) | `tools/calcom --account circles` | Circles · Listening Seats (to be shared with the second account) |
 
 Both Circle calendars are excluded from conflict checking on the main account.
 The second account's sign-in email is private: it carries a name Ana keeps out
 of public view. Never write it into this repo or onto a page.
 
-## Use the MCP first
+## Use tools/calcom first
 
-The Cal.com MCP is signed in to the main account. It creates, edits, books and
-cancels there, and it can read open times and book or cancel seats on the
-second account. Editing the second account's events and settings goes through
-Chrome (see `.claude/skills/browser-work/sites/cal.md`).
+`tools/calcom` calls Cal.com API v2 for either account, chosen per call
+(`--account main` or `--account circles`). Each account's API key lives in
+gopass (`cal.com/api-key-main`, `cal.com/api-key-circles`); the tool reads it
+itself, so it never appears in output or on a command line. Run
+`tools/calcom` with no arguments for its commands: `event-types`,
+`event-type <id>`, `update-event-type <id> '<json>'`, `schedules`,
+`update-schedule`, `slots`, and `api <METHOD> <path> [json]` for anything else
+(bookings, `POST /v2/event-types`, `POST /v2/schedules`).
+
+Field names for `update-event-type`: `title`, `seats`
+(`{"seatsPerTimeSlot":N,"showAttendeeInfo":false,"showAvailabilityCount":true}`),
+`scheduleId`, `bookingWindow` (`[{"type":"range","value":["YYYY-MM-DD","YYYY-MM-DD"]}]`),
+`slotInterval`, `locations` (`[{"type":"link","link":…,"public":false}]`),
+`hidden`, `hideOrganizerEmail`.
+
+The browser is the last resort (see `.claude/skills/browser-work/sites/cal.md`):
+only for what the API can't do, such as PayPal on an event.
 
 ## Opening a Circle date
 
@@ -51,9 +64,8 @@ For each seat, make one event with the same title, words and length:
 - **Same video link** in both, so speakers and listeners meet in one room.
   Ana uses Google Meet: make the Circle's event in her primary Google
   Calendar with a Meet link (see the Gmail access memory), then set that link
-  as each seat's location. The MCP's `update_event_type` rejects locations;
-  `call_api_operation` with `EventTypesController_2026_06_12_updateEventType`
-  and `{"type":"link","link":…,"public":false}` works.
+  as each seat's location: `update-event-type` with
+  `{"locations":[{"type":"link","link":…,"public":false}]}`.
 - **Mark the Circle's Google Calendar event Free** (`transparency:
   transparent`, `sendUpdates=none`). Ana's primary calendar is checked for
   conflicts on the main account, so a busy Meet event hides the speaking
@@ -62,8 +74,7 @@ For each seat, make one event with the same title, words and length:
   plan (refused 5 Dec 2026).
 - **Second account only:** turn on *Hide organizer's email* on every event.
 
-Then book nothing. Check both events through the MCP (`get_availability` for
-each username and slug): the hour shows, with the full seat count.
+Then book nothing. Check both events with `tools/calcom --account … slots <id> <date> <next day>`: the hour shows, with the full seat count.
 
 ## One booking, not two
 

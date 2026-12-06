@@ -98,8 +98,11 @@ photo, brand colour and bio. Confirmation emails then come from the same name.
   default video app on main.
 - The first real date exists: The Pulse of Life, 21 Dec 2026, both seats.
 
-## Still to check
+## Still to do
 
-- Share Circles · Listening Seats with the second account, and connect its
-  Google Calendar to write only there (not checked 5 Dec).
-- The second account's brand colour to match the main one (not checked 5 Dec).
+- Share Circles · Listening Seats with the second account, and connect that
+  account's Google Calendar to write only there. Checked 5 Dec 2026: the
+  calendar has only Ana's own owner access, and the second account writes to
+  its own primary calendar.
+- Brand colour: checked 5 Dec 2026, both accounts use the same colours
+  (`#292929` light, `#fafafa` dark). Nothing to do.

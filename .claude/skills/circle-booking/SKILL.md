@@ -98,11 +98,15 @@ photo, brand colour and bio. Confirmation emails then come from the same name.
   default video app on main.
 - The first real date exists: The Pulse of Life, 21 Dec 2026, both seats.
 
-## Still to do
+## Calendar and colour (checked 5 Dec 2026)
 
-- Share Circles · Listening Seats with the second account, and connect that
-  account's Google Calendar to write only there. Checked 5 Dec 2026: the
-  calendar has only Ana's own owner access, and the second account writes to
-  its own primary calendar.
-- Brand colour: checked 5 Dec 2026, both accounts use the same colours
-  (`#292929` light, `#fafafa` dark). Nothing to do.
+- Circles · Listening Seats is shared with the second account (can edit), and
+  that account's Cal.com now writes bookings to it (destination calendar). It
+  is not used for conflict checking. The share only appears in the second
+  account's calendar list once it has opened the calendar's add link in
+  Google Calendar, done as `calendar.google.com/calendar/u/<n>/r?cid=<base64 id>`
+  in Chrome while signed in to that account.
+- Brand colour: both accounts use the same colours (`#292929` light,
+  `#fafafa` dark).
+
+Nothing else is outstanding.

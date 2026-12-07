@@ -73,4 +73,5 @@ Still to do: **step 8, the letter** (show Ana the full draft; send only on her y
 - Cal.com main: event 8192992, slug `mother-spirit-open-circle-2026-12-13`, 27 seats, hidden, schedule 2731396, booking window 13 Dec, location = the Meet link (private).
 - Google Calendar primary: event `70ef19ubu109esjgp7onpr2gd4`, marked Free (transparent) so it does not hide the Cal.com hour.
 - Live: mother-spirit.com/gatherings/open-circle/ (mother-spirit-webpage df872f4), Gatherings card; anaseahawk.com Conversations card + Women's Circle date (website 5706397).
-- Still to do once Chrome is reconnected: Kit broadcast 27485894 → "Three Circles before the winter gate" (order Women's, Open, Pulse; hosts named in full; ~240px photos; drop "One is already planned…"), test to Ana; Cal.com workflow reminders 24 h and 1 h (API refuses personal workflows).
+- Done 6 Dec evening: Kit broadcast 27485894 is now "Three Circles before the winter gate" (order Women's, Open, Pulse; hosts named in full; 240px photos; outlined Details buttons), still scheduled Mon 7 Dec 10:00 EST = 15:00 UT, 12 subscribers; test arrived in Ana's Gmail.
+- Still to do: Cal.com workflow reminders 24 h and 1 h for event 8192992. Chrome's Cal.com is signed in to the circles account; Ana will sign in to the main account first (API refuses personal workflows).

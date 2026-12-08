@@ -65,6 +65,24 @@ Ana likes Hemingway. Keep sentences short and plain, and keep the pace moving.
 
 ---
 
+## Essays and the archive
+
+Ana's story is told once, in the essays. The archive (Sovereign Biophysics
+and other method or reference pieces) is written plain: no "I", no author
+named, observations stated as record. Where the archive touches her story, a
+sentence or two of first person may stand inside a clearly personal passage,
+with a link to the essay that tells it in full. Never retell the story in a
+second version, and never let two pieces state its facts differently (date,
+time of day, place).
+
+Pieces link to one another wherever the reader would naturally want to go
+next: essay to archive chapter and back, chapter onward into the archive.
+
+When reflowing an existing piece, check its quotes and citations against
+the source text before publishing it again.
+
+---
+
 ## The chart behind the voice
 
 This voice was found through Ana's natal chart, read in Dane Rudhyar's

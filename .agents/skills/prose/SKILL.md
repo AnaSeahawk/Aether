@@ -147,6 +147,24 @@ than invites. See `soul.md`: *"Invite, don't push."*
 **Instructive constructions:** "you should," "you will find," "try to," "notice
 how." The body is not addressed directly. The voice witnesses; it does not direct.
 
+## Speak from what is there
+
+Write from the substance, not against its reception. Readers already carry
+their own recoil, doubt or stigma. The page does not name it for them.
+
+- Do not describe the reader's disgust, shame, taboo or fear, or the
+  culture's verdict on the subject. Open with what the thing is.
+- Do not answer objections no one has raised. Lines such as "this is not
+  medical guidance", "it does not establish a rule for another person's body"
+  or "their practice is not incomplete" are defence, not content. Cut them.
+- No disclaimers, reading-register bands, "not medical guidance" notices or
+  claim labels inside a piece. The writing stays clear of directing anyone's
+  body through how its sentences are made: observation, record and source,
+  never instruction.
+- Section labels and headings say what a section holds, not what it is not.
+
+---
+
 ## Website invitation language
 
 Website copy carries the same relational boundary as longer prose. The page

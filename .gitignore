@@ -7,3 +7,7 @@ __pycache__/
 
 # Solar Journal: 9MB photo master kept local; web version is committed
 .agents/skills/solar-journal/instruments-photo.jpg
+
+# Local scratch and uploads: never public
+output/
+.codex-attachments/

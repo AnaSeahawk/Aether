@@ -25,3 +25,14 @@
   newsletters; as of 2026-11-21 none do, and "Enable by default" is off.
 - **Helpers:** they decline or are refused on save, publish and settings
   clicks. The main agent makes those clicks, where Ana's yes was given.
+- **Add a subscriber by hand:** `/subscribers`, then "Add subscribers", then
+  add a single subscriber, with first name, email and a tag (no form, so no
+  confirmation email). A new tag can be made from that dialog's "new tag"
+  toggle. Search with the status filter cleared to see unsubscribed people too.
+  New subscribers can take 10–30 seconds to show in the list.
+- **Send an old letter to a few people:** open the sent broadcast, use
+  "Duplicate", then on the Publish step tick "Send email" and replace "All
+  Subscribers" with "Subscribed to → tags → <tag>". The "Review Broadcast"
+  modal shows the recipient count and a black "Send email" button. Helpers
+  stop at that modal; the main agent sends.
+- **Tags so far:** "Mother Spirit hosts" 27089252 (Fiona and Megan, 9 Dec 2026).

@@ -55,7 +55,7 @@ Settled with Ana:
 
 Done:
 - **Speaking seat** (main account): event type 8186216, `cal.com/anaseahawk/pulse-of-life-2026-12-21-speaking`, hidden, 4 seats, schedule 2729309, slotInterval 30, one-day window. API shows 21 Dec 14:30 CST, 4 of 4 open. Writes to Circles · Speaking Seats.
-- **Google Meet room:** event "The Pulse of Life · A Circle of The Living Year" in Ana's primary Google Calendar, 21 Dec 14:30–16:30, Meet `https://meet.google.com/pqw-mjnd-xtf`. Set as the speaking seat's location; use the same link for the listening seat.
+- **Google Meet room:** event "The Pulse of Life · A Circle of The Living Year" in Ana's primary Google Calendar, 21 Dec 14:30–16:30, with its Meet room (kept private there). Set as the speaking seat's location; use the same link for the listening seat.
 - Programme's speaking button wired to that page (website `35fc183`). Website commits are **local only**; nothing pushed.
 
 Waiting for Ana, back in the office:
@@ -78,6 +78,6 @@ Waiting for Ana, back in the office:
 - **Ana's decision: nothing goes live until both seats are ready.** In one sitting when she is home:
   1. Ana connects Claude in Chrome; agent turns on PayPal (US$10, on booking) for event 8186216.
   2. Ana installs PayPal on the second Cal.com account (her Client ID and Secret).
-  3. Ana gives the listening cap; agent creates the listening seat on the second account (same title pattern, Meet `https://meet.google.com/pqw-mjnd-xtf`, Hide organizer's email, US$5, slotInterval 30), then replaces `#book-listening` in `programme.md` (two places) with its link and rebuilds.
+  3. Ana gives the listening cap; agent creates the listening seat on the second account (same title pattern, the same Meet room, kept private on the calendar event, Hide organizer's email, US$5, slotInterval 30), then replaces `#book-listening` in `programme.md` (two places) with its link and rebuilds.
   4. Shorten The Living Year page's Circles section to point at `/conversations/#held`.
   5. Ana says "publish": push the website, link from The Living Year calendar and home page, then the letter.

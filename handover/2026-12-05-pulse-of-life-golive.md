@@ -6,7 +6,7 @@ Load first: `circle-booking`, `living-year-circles`, `browser-work` (and its `si
 
 ## The Circle
 
-The Pulse of Life, Monday 21 December 2026, 14:30–16:30 CST (America/Mexico_City), a **Witnessed Circle** hosted by Ana with **Li Goldragon**, astrologer and guest speaker. Six speaking seats in all (Ana and Li hold two), so **4 open to book at US$10**; listening seats **US$5**; the open seat is never booked. Google Meet room: `https://meet.google.com/pqw-mjnd-xtf` (event in Ana's primary Google Calendar).
+The Pulse of Life, Monday 21 December 2026, 14:30–16:30 CST (America/Mexico_City), a **Witnessed Circle** hosted by Ana with **Li Goldragon**, astrologer and guest speaker. Six speaking seats in all (Ana and Li hold two), so **4 open to book at US$10**; listening seats **US$5**; the open seat is never booked. Google Meet room: kept private, on the event in Ana's primary Google Calendar.
 
 ## Done
 

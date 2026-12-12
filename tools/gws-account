@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# gws (Google Workspace CLI) for one named Google account.
+#   tools/gws-account <account> <gws args...>
+#   tools/gws-account --list
+# "main" is Ana's own account, signed in under the default ~/.config/gws.
+# Every other account keeps its own sign-in under ~/.config/gws/accounts/<address>/.
+# See .agents/skills/gws/SKILL.md.
+set -euo pipefail
+export PATH="/run/current-system/sw/bin:$HOME/.nix-profile/bin:$PATH"
+export GOOGLE_WORKSPACE_CLI_KEYRING_BACKEND="${GOOGLE_WORKSPACE_CLI_KEYRING_BACKEND:-file}"
+base="$HOME/.config/gws"
+if [[ $# -eq 0 || "${1:-}" == "--list" ]]; then
+  echo "main"; ls -1 "$base/accounts" 2>/dev/null || true; exit 0
+fi
+acct="$1"; shift
+if [[ "$acct" == "main" ]]; then
+  dir="$base"
+else
+  dir="$base/accounts/$acct"
+  if [[ ! -d "$dir" ]]; then
+    echo "gws-account: no folder for $acct. Use \"main\" for Ana's own account, or add one (see the gws skill)." >&2
+    exit 2
+  fi
+  [[ -f "$dir/client_secret.json" ]] || cp "$base/client_secret.json" "$dir/"
+fi
+export GOOGLE_WORKSPACE_CLI_CONFIG_DIR="$dir"
+exec gws "$@"

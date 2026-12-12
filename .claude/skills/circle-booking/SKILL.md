@@ -79,6 +79,26 @@ For each seat, make one event with the same title, words and length:
 
 Then book nothing. Check both events with `tools/calcom --account … slots <id> <date> <next day>`: the hour shows, with the full seat count.
 
+## Mother Spirit Open Circle
+
+The Open Circle is free (dāna), so it is one event on the main account, not
+two seats: slug `mother-spirit-open-circle-<yyyy-mm-dd>`, seats on, hidden,
+one-date booking window, Meet link as the location. The first was 13 Dec 2026
+(event 8192992); copy its description for each new date.
+
+Its description always ends with the sign-up line, then the Open Circle page
+(Ana, 12 Dec 2026):
+
+```
+Invitations to future Open Circles come through the Mother Spirit letter. To receive them, sign up at https://mother-spirit.com/#posted-h
+
+https://mother-spirit.com/gatherings/open-circle/
+```
+
+Guests who book are not added to Kit: they join the letter themselves, by
+that line or by Ana's word on the call. Mail to guests never goes from the
+Mother Spirit Gmail, which is for admin only.
+
 ## One booking, not two
 
 The visitor never chooses an account. On the Circle's page on anaseahawk.com,

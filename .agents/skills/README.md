@@ -79,7 +79,6 @@ Capability workflows any role may load when the task involves that tooling:
 | `book-collaboration` | co-creating a book with another author: manuscripts, series bible, discussion journal, Drive drafts into Git | active | original | 2026-10-14 |
 | `living-year-circles` | designing and evaluating speaking seats, listening seats, and the open chair in The Living Year Circles | active | original | 2026-12-05 |
 | `circle-booking` | opening a Circle date on Cal.com: a speaking seat and a listening seat on two accounts, booked as one | active (Claude-specific; uses the Cal.com MCP) | original (seat test, 2026-11-27) | 2026-11-27 |
-| `gws` | reading or writing Ana's Gmail, Calendar, Drive, Docs or Sheets from the shell, per account (Ana Seahawk "main", Mother Spirit); adding an account or repairing a sign-in | active | original (Ana, 2026-12-11) | 2026-12-11 |
 
 ## Harness skills
 

@@ -5,6 +5,14 @@ description: Open a Circle date for booking on Cal.com — a speaking seat on An
 
 # Skill — circle-booking
 
+**Since 13 December 2026 (Ana): one kind of seat.** Every Circle is an Open
+Circle; everyone books the same seat (US$5; The Pulse of Life free), on the
+second account, and the people holding the Circle are added there by Ana, not
+booked. The two-account setup below stays in place in case two price tiers
+return. Still to tidy: the free Pulse event on the second account is titled
+"The Pulse of Life · Listening seat", and the old speaking-seat event remains
+on the main account (unlinked, no bookings).
+
 A Circle has two kinds of seat: a **speaking seat** (joins the conversation)
 and a cheaper **listening seat** (present and receiving). On one Cal.com
 account, a booking on one event blocks that hour on every other event of the

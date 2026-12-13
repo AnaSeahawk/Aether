@@ -1,26 +1,27 @@
 ---
 name: living-year-circles
-description: Design and evaluate The Living Year Circles with speaking seats, listening seats, and an open seat. Use for format research, ticket pricing, facilitation, or pilot debriefs.
+description: Design and evaluate The Living Year Circles, held as Open Circles with an inner ring, the open seat, and one kind of seat for everyone. Use for format research, ticket pricing, facilitation, or pilot debriefs.
 ---
 
 # The Living Year Circles
 
-A Circle is one gathering with two ways to take part. A speaking seat reserves
-time in the inner conversation. A listening seat is for listening throughout
-the gathering. The host can invite a listener who raises their hand to speak
-briefly in the open seat and then return to listening. Keep the open seat out
-of the ticket inventory. Ana chose the name "the open seat" on 5 December 2026;
-use it everywhere on the site. Outside sources call it the open chair.
+Since 13 December 2026 (Ana) there is one form, the **Open Circle**, and one
+kind of seat. The inner ring holds the people holding that Circle, at most six:
+its hosts and presenters, or for a group Circle, the people who asked for it.
+Never call the inner ring "by invitation"; name who holds it on the Circle's own
+page, and name a guest only after they have agreed. Beside them is **the open
+seat** (Ana's name, 5 December 2026; outside sources say the open chair):
+anyone around the ring may raise a hand, come into it, speak, and return.
+Everyone else books one seat, US$5, "like a yoga class". The Pulse of Life
+(21 December 2026) is free, shown as ~~US$5~~ free. "Witnessed Circle" and the
+speaking/listening price split are retired: the split felt like separation,
+and people hesitated to book the speaking seat. The Women's Shivambu Circle
+(Ana with Fiona and Megan, Mother Spirit) keeps its own page at
+circle.mother-spirit.com, unchanged until Ana has asked them. Everything lives
+on Conversations & Circles (`/conversations/#circles`, `#held`).
 
-Two styles of Circle (Ana, 5 December 2026). The **Witnessed Circle** is the
-two-ring style above; every Living Year Circle is held this way. The **Open
-Circle** is one ring, completely open: a hand goes up, the host invites, and
-one voice speaks at a time. The Women's Shivambu Circle (Ana with Fiona and
-Megan, Mother Spirit) is held this way, and the Open Circle links to its
-booking at circle.mother-spirit.com. A group booking takes either style by size: a small
-group as an Open Circle, a larger one as a Witnessed Circle. Both live on
-Conversations & Circles (`/conversations/#circles`, `#held`); there is no
-separate Circles page.
+Older sections below still speak of speaking and listening seats; read them as
+history where they differ.
 
 Use the [private pilot research note](../../../Components/the-vessel/90-ops/agent-reports/living-year-circles-2026-12-05/001_circle-format-and-pricing.md)
 for source background and the proposed launch prices. Use the latest prices and

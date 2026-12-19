@@ -5,6 +5,14 @@ description: Design and evaluate The Living Year Circles, held as Open Circles w
 
 # The Living Year Circles
 
+**Read the Circles master first** (`Components/website/conversations/circles-master.md`).
+Since 19 December 2026 it holds all Circle language for anaseahawk.com, Mother
+Spirit and circle.mother-spirit.com: the names (Sharing Circle, Interactive
+Learning Circle, Free to Book, Paid Seat, Dāna), the card line (where · kind ·
+seat), how each kind is held, the seat terms, the recording line, the Cal.com
+description standard and the checklist for making and retiring a Circle.
+Change wording there first, then carry it to the sites and to Cal.com.
+
 Since 13 December 2026 (Ana) there is one form, the **Open Circle**, and one
 kind of seat. The inner ring holds the people holding that Circle, at most six:
 its hosts and presenters, or for a group Circle, the people who asked for it.

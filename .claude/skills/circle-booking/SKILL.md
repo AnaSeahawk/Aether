@@ -5,8 +5,18 @@ description: Open a Circle date for booking on Cal.com — a speaking seat on An
 
 # Skill — circle-booking
 
+**Read the Circles master first** (`Components/website/conversations/circles-master.md`).
+Since 19 December 2026 it holds all Circle language for anaseahawk.com, Mother
+Spirit and circle.mother-spirit.com: the names (Sharing Circle, Interactive
+Learning Circle, Free to Book, Paid Seat, Dāna), the card line (where · kind ·
+seat), how each kind is held, the seat terms, the recording line, the Cal.com
+description standard and the checklist for making and retiring a Circle.
+Change wording there first, then carry it to the sites and to Cal.com.
+
 **Since 13 December 2026 (Ana): one kind of seat.** Every Circle is an Open
-Circle; everyone books the same seat (US$5; The Pulse of Life free). From
+Circle; everyone books the same seat. Since 19 December 2026 a seat is Free to
+Book (gift after, US$7–23 suggested) or a Paid Seat (set price, limited,
+non-refundable, non-transferable); see the master. From
 14 December 2026 (Ana) Circles are booked on the **main account**; the second
 account is kept but paused (nothing linked to it). The Pulse of Life is event
 8186216 on main: "The Pulse of Life", cal.com/anaseahawk/pulse-of-life-2026-12-21,

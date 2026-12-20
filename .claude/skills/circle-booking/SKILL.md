@@ -5,14 +5,15 @@ description: Open a Circle date for booking on Cal.com — one event on Ana's ma
 
 # Skill — circle-booking
 
-**Read the Circles master first** (`Components/website/conversations/circles-master.md`).
+**Read the Circles master first** (`Components/website/golden/circles.md`).
 Since 19 December 2026 it holds all Circle language for anaseahawk.com, Mother
 Spirit and circle.mother-spirit.com: the names (Sharing Circle, Interactive
 Learning Circle, Free to Book, Paid Seat, Dāna), the card line (where · kind ·
-seat), how each kind is held, the seat terms, the recording line, the gift
-sentence, the **Cal.com description template** (section 9) and the checklist
+seat), how each kind is held, the seat terms, the recording line, the **Cal.com description template** (section 9) and the checklist
 for making and retiring a Circle (section 10). Change wording there first,
 then carry it to the sites and to Cal.com.
+The gift sentence, its links and the one-to-one prices live in its sibling
+Golden Document, `Components/website/golden/offers-and-giving.md`.
 
 ## The shape of a booking
 

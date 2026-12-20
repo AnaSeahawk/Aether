@@ -1,6 +1,6 @@
 ---
 name: circle-booking
-description: Open a Circle date for booking on Cal.com — a speaking seat on Ana's main account and a listening seat on her second account, made to feel like one booking. Use when Ana sets a date for a Circle, changes its seats or prices, or asks how Circle booking works.
+description: Open a Circle date for booking on Cal.com — one event on Ana's main account, one kind of seat for everyone, Free to Book, Paid Seat or Dāna as the Circles master names it. Use when Ana sets a date for a Circle, changes its seat or price, or asks how Circle booking works.
 ---
 
 # Skill — circle-booking
@@ -9,35 +9,31 @@ description: Open a Circle date for booking on Cal.com — a speaking seat on An
 Since 19 December 2026 it holds all Circle language for anaseahawk.com, Mother
 Spirit and circle.mother-spirit.com: the names (Sharing Circle, Interactive
 Learning Circle, Free to Book, Paid Seat, Dāna), the card line (where · kind ·
-seat), how each kind is held, the seat terms, the recording line, the Cal.com
-description standard and the checklist for making and retiring a Circle.
-Change wording there first, then carry it to the sites and to Cal.com.
+seat), how each kind is held, the seat terms, the recording line, the gift
+sentence, the **Cal.com description template** (section 9) and the checklist
+for making and retiring a Circle (section 10). Change wording there first,
+then carry it to the sites and to Cal.com.
 
-**Since 13 December 2026 (Ana): one kind of seat.** Every Circle is an Open
-Circle; everyone books the same seat. Since 19 December 2026 a seat is Free to
-Book (gift after, US$7–23 suggested) or a Paid Seat (set price, limited,
-non-refundable, non-transferable); see the master. From
-14 December 2026 (Ana) Circles are booked on the **main account**; the second
-account is kept but paused (nothing linked to it). The Pulse of Life is event
-8186216 on main: "The Pulse of Life", cal.com/anaseahawk/pulse-of-life-2026-12-21,
-free (PayPal off), 27 seats, hidden, same Meet room. The second account's
-free Pulse event (8256929) is unlinked. Everything below about two seats and
-two accounts is history, kept in case two tiers ever return.
+## The shape of a booking
 
-A Circle has two kinds of seat: a **speaking seat** (joins the conversation)
-and a cheaper **listening seat** (present and receiving). On one Cal.com
-account, a booking on one event blocks that hour on every other event of the
-same host, so the two seats can't share a time there. The answer, tested on
-27 Nov 2026: two accounts that look like one.
+- **One kind of seat, the same for everyone** (Ana, 13 Dec 2026). Every Circle
+  is an Open Circle. One Cal.com event per Circle date, on the **main account**
+  (`cal.com/anaseahawk`).
+- **The seat is one of three**, decided when the Circle is made:
+  - **Free to Book**: no payment on Cal.com (PayPal off). The gift comes after.
+  - **Paid Seat**: PayPal on at the set price, paid on booking. Limited seats;
+    non-refundable and non-transferable.
+  - **Dāna**: only Mother Spirit's Community Call. No payment.
+- **People arrive from the Circle's own page**, never from Cal.com directly:
+  card buttons read "Details →" and lead to that page, whose Register button
+  opens the Cal.com event (see the action-buttons skill).
 
-| Seat | Cal.com account | Reached by | Google calendar |
-|---|---|---|---|
-| Speaking | `cal.com/anaseahawk` (main) | `tools/calcom --account main` | Circles · Speaking Seats |
-| Listening | `cal.com/anaseahawk-circles` (second) | `tools/calcom --account circles` | Circles · Listening Seats (to be shared with the second account) |
-
-Both Circle calendars are excluded from conflict checking on the main account.
-The second account's sign-in email is private: it carries a name Ana keeps out
-of public view. Never write it into this repo or onto a page.
+The second account (`cal.com/anaseahawk-circles`, `--account circles`) is kept
+but paused, with nothing linked to it. Its sign-in email is private: it carries
+a name Ana keeps out of public view. Never write it into this repo or onto a
+page. Two accounts were used from 27 Nov to 13 Dec 2026 for two seat tiers
+(speaking and listening), because one Cal.com host can't take two events in
+the same hour; that is retired. If tiers ever return, that was the answer.
 
 ## Use tools/calcom first
 
@@ -64,44 +60,52 @@ only for what the API can't do, such as PayPal on an event.
 
 ## Opening a Circle date
 
-Get from Ana: the Circle, the date and hour (her time zone, America/Mexico_City
-unless she says otherwise), the length (most Circles run two hours: 90 minutes,
-then 30 minutes of open conversation), the price and the cap for each seat.
+Get from Ana: the Circle, its kind (Sharing or Interactive Learning) and seat
+(Free to Book, Paid Seat and its price, or Dāna), the date and hour (her time
+zone, America/Mexico_City unless she says otherwise), the length (about ninety
+minutes for a Sharing Circle, two hours for an Interactive Learning Circle)
+and the cap.
 
-For each seat, make one event with the same title, words and length:
+Make one event:
 
-- **Title:** `<Circle name> · Speaking seat` and `<Circle name> · Listening seat`.
-- **Slug:** `<circle-slug>-<yyyy-mm-dd>-speaking` and `…-listening`.
+- **Title:** the Circle's name. **Slug:** `<circle-slug>-<yyyy-mm-dd>`.
+- **Description:** fill in the master's Cal.com template (section 9): card
+  line, date, what it is, how it is held, the seat wording, the recording
+  line, the before-the-Circle advice.
 - **Seats on,** with Ana's cap; show the count of seats left; don't share
   attendee information between guests.
-- **Hidden from the profile.** People arrive from the website, not the
-  Cal.com profile.
+- **Hidden from the profile.**
 - **One hour only:** a booking window of that one date (range type), and an
   availability schedule that opens only that hour (a weekly slot on that
   weekday plus a date override). Set `slotInterval` to 30: a two-hour event
   otherwise steps in two-hour slots from midnight, and a start such as 14:30
   never appears.
-- **Payment:** PayPal at that seat's price, paid on booking. The API cannot
-  set payment; turn it on in the Cal.com web app (event → Apps → PayPal).
-- **Same video link** in both, so speakers and listeners meet in one room.
-  Ana uses Google Meet: make the Circle's event in her primary Google
-  Calendar with a Meet link (see the Gmail access memory), then set that link
-  as each seat's location: `update-event-type` with
+- **Payment:** for a Paid Seat only, PayPal at the price, paid on booking. The
+  API cannot set payment; turn it on in the Cal.com web app (event → Apps →
+  PayPal). Free to Book and Dāna leave PayPal off.
+- **Video link:** Ana uses Google Meet. Make the Circle's event in her primary
+  Google Calendar with a Meet link (see the Gmail access memory), then set it
+  as the location: `update-event-type` with
   `{"locations":[{"type":"link","link":…,"public":false}]}`.
-- **Mark the Circle's Google Calendar event Free** (`transparency:
-  transparent`, `sendUpdates=none`). Ana's primary calendar is checked for
-  conflicts on the main account, so a busy Meet event hides the speaking
-  seat's hour (found 5 Dec 2026).
+- **Mark that Google Calendar event Free** (`transparency: transparent`,
+  `sendUpdates=none`). Ana's primary calendar is checked for conflicts, so a
+  busy Meet event hides the Circle's own hour (found 5 Dec 2026).
 - **Thank-you page:** Cal.com's own. A success redirect needs a paid team
   plan (refused 5 Dec 2026).
-- **Second account only:** turn on *Hide organizer's email* on every event.
 
-Then book nothing. Check both events with `tools/calcom --account … slots <id> <date> <next day>`: the hour shows, with the full seat count.
+Then book nothing. Check with `tools/calcom --account main slots <id> <date> <next day>`:
+the hour shows, with the full seat count. Announce the date at least a week
+ahead.
 
-## Mother Spirit Open Circle
+## After it is held
 
-The Open Circle is free (dāna), so it is one event on the main account, not
-two seats: slug `mother-spirit-open-circle-<yyyy-mm-dd>`, seats on, hidden,
+Follow the master's checklist (section 10): hide the Cal.com event, take its
+cards down on every site, and turn its page to "Held on …" with no booking
+button.
+
+## Mother Spirit Community Call (Dāna)
+
+The Community Call is always Dāna: one event on the main account, no payment, slug `mother-spirit-open-circle-<yyyy-mm-dd>`, seats on, hidden,
 one-date booking window, Meet link as the location. The first was 13 Dec 2026
 (event 8192992); copy its description for each new date.
 
@@ -118,34 +122,11 @@ Guests who book are not added to Kit: they join the letter themselves, by
 that line or by Ana's word on the call. Mail to guests never goes from the
 Mother Spirit Gmail, which is for admin only.
 
-## One booking, not two
+## Set up so far
 
-The visitor never chooses an account. On the Circle's page on anaseahawk.com,
-one "Take a seat" block shows the date once, then the two seats side by side:
-the speaking and listening pictures already used on the site, a line each, the
-price, and a button. Each button opens that seat's Cal.com page.
-
-Keep the two Cal.com accounts looking the same: name **Ana Seahawk**, the same
-photo, brand colour and bio. Confirmation emails then come from the same name.
-
-## Set up so far (checked 5 Dec 2026)
-
-- PayPal is connected on both accounts and on for both Pulse of Life seats
-  (speaking 10 USD on main, listening 5 USD on the second, paid on booking).
-  For each new date, turning it on per seat is still a web-app step.
-- The second account's photo matches the main one. Ana's Google Meet is the
-  default video app on main.
-- The first real date exists: The Pulse of Life, 21 Dec 2026, both seats.
-
-## Calendar and colour (checked 5 Dec 2026)
-
-- Circles · Listening Seats is shared with the second account (can edit), and
-  that account's Cal.com now writes bookings to it (destination calendar). It
-  is not used for conflict checking. The share only appears in the second
-  account's calendar list once it has opened the calendar's add link in
-  Google Calendar, done as `calendar.google.com/calendar/u/<n>/r?cid=<base64 id>`
-  in Chrome while signed in to that account.
-- Brand colour: both accounts use the same colours (`#292929` light,
-  `#fafafa` dark).
-
-Nothing else is outstanding.
+- PayPal is connected on the main account; Google Meet is its default video
+  app. Brand colour `#292929` light, `#fafafa` dark.
+- The Pulse of Life is event 8186216 on main:
+  cal.com/anaseahawk/pulse-of-life-2026-12-21, Free to Book (PayPal off),
+  27 seats, hidden. Held 21 Dec 2026; retire it after, per section 10.
+- The second account's free Pulse event (8256929) is unlinked.

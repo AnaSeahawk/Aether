@@ -106,7 +106,7 @@ button.
 
 ## Mother Spirit Community Call (Dāna)
 
-The Community Call is always Dāna: one event on the main account, no payment, slug `mother-spirit-community-call-<yyyy-mm-dd>` (the first, 13 Dec 2026, was `mother-spirit-open-circle-2026-12-13`), seats on, hidden,
+The Community Call is always Dāna, with 36 seats (a third of 108; Ana, 21 Dec 2026): one event on the main account, no payment, slug `mother-spirit-community-call-<yyyy-mm-dd>` (the first, 13 Dec 2026, was `mother-spirit-open-circle-2026-12-13`), seats on, hidden,
 one-date booking window, Meet link as the location. The first was 13 Dec 2026
 (event 8192992); copy its description for each new date.
 

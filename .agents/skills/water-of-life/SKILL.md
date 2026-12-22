@@ -31,28 +31,35 @@ it. On the site their names link to `anaseahawk.com`,
 
 ---
 
+## The Golden Document comes first
+
+`Components/website/golden/water-of-life.md` holds the archive's names, its
+homes, its keepers, its terms, its invitations and its giving links, with every
+place each one appears. Read it before changing any of them, change it there
+first, and follow its section 8. This skill holds only the steps of the work.
+
+---
+
 ## Repositories
 
-- **Website (public):** `/home/bird/Git/the-water-of-life/` →
-  `github.com/AnaSeahawk/the-water-of-life`
-  - Hugo static site, deployed to GitHub Pages
-  - Site lives at `https://anaseahawk.github.io/the-water-of-life/`
-  - Hugo template functions (`relURL` etc.) do NOT work in content `.md`
-    files — only in layout templates. Use relative paths (`../privacy/`)
-    in content.
-- **Keeping (private):** `/home/bird/Git/water-of-life-keeping/` →
+- **Public, the archive's one home:** `Components/the-water-of-life/`, a
+  submodule of Aether → `github.com/AnaSeahawk/the-water-of-life`
+  - Hugo static site in `site/`, deployed to `https://water.mother-spirit.com/`
+    by GitHub Actions on each push that touches `site/`
+  - `templates/`: the observation template and the conversation guide
+  - The founding document has one copy:
+    `site/content/methodology/founding-document.md`
+- **Private keeping:** `/home/bird/Git/water-of-life-keeping/` →
   `github.com/AnaSeahawk/water-of-life-keeping`
   - `in-progress/` — a retelling until it is published, then deleted
   - `mailing-list.md` — emails left for news of upcoming events
   - `originals/` — the 005 and 006 originals only; no new originals
-- **Aether:** `/home/bird/Git/aether/Components/the-water-of-life/`
-  - Methodology and templates (synced with website versions)
+  - `reference/` — the 2024 UTRI questionnaire
 
-The founding document exists in three copies: the website's
-`site/content/methodology/founding-document.md` and
-`methodology/founding-document.md`, and Aether's
-`Components/the-water-of-life/methodology/founding-document.md`. Edit
-all three together.
+Keep one working copy of each. Never clone a second, and never copy a file from
+one into another. After a push to the public repository, commit and push the new
+submodule pointer in Aether. Never rewrite the public history: the privacy page
+links into it.
 
 Water of Life material does not go in the Vessel.
 
@@ -276,7 +283,7 @@ the form or consent without explicit direction.
 - **Form backend:** Formspree (`https://formspree.io/f/xnpqnbzk`), 50 submissions/month free tier
 - **Booking:** `https://cal.com/anaseahawk/the-water-of-life-a-conversation`
 - **Template functions in content files:** Hugo does NOT process Go template syntax (`relURL`, etc.) in `.md` content files. Use relative paths (`../privacy/`, `../images/foo.jpg`) instead.
-- **GitHub Pages base path:** site lives at `/the-water-of-life/`, not root
+- **Base path:** the site lives at the root of `water.mother-spirit.com`
 - **Logo:** none yet. The Ana Seahawk emblem is not the archive's logo; leave the spot blank.
 
 ---
@@ -286,7 +293,7 @@ the form or consent without explicit direction.
 When a pattern emerges that the current model does not capture, or when
 a framing problem is discovered:
 
-1. Document the issue in `Components/the-water-of-life/methodology/`.
+1. Document the issue in the Golden Document, under Decisions.
 2. Update this skill file.
 3. Do not retroactively alter existing observations to fit new
    structure — the archive's integrity depends on observations
@@ -300,7 +307,8 @@ cannot see without it?" If the answer isn't compelling, don't add it.
 
 ## See also
 
-- `Components/the-water-of-life/methodology/founding-document.md`
+- `Components/website/golden/water-of-life.md`
+- `Components/the-water-of-life/site/content/methodology/founding-document.md`
 - `Components/the-water-of-life/templates/contributor-template.md`
 - `Components/the-water-of-life/templates/interview-guide.md`
 - `.agents/skills/sensitive-content/SKILL.md`

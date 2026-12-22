@@ -82,7 +82,7 @@ section 11 for public versus private report placement.
 ## Projects
 
 - [Sovereign Biophysics](Components/website/sovereign-biophysics-distillation/) — a living research archive of endogenous distillation
-- [The Water of Life](Components/the-water-of-life/) — an open observational archive collecting first-person accounts of auto-urine practice
+- [The Water of Life](Components/the-water-of-life/) — a cooperative archive of firsthand accounts of auto-urine practice, retold with light editing ([water.mother-spirit.com](https://water.mother-spirit.com/))
 - [Mother Spirit](https://linktr.ee/motherspirit) — community
 
 ## Support this work

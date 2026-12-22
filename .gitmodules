@@ -22,3 +22,6 @@
 [submodule "Components/workshops"]
 	path = Components/workshops
 	url = git@github.com:AnaSeahawk/workshops.git
+[submodule "Components/the-water-of-life"]
+	path = Components/the-water-of-life
+	url = git@github.com:AnaSeahawk/the-water-of-life.git

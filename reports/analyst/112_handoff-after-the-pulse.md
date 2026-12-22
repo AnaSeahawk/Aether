@@ -24,10 +24,10 @@ For the next conversation. Ana is in Oaxaca to about 8 March 2027.
 
 ## Open threads
 
-1. Google Calendar entries for the four Learning Circles still carry old Meet
-   links (gcal ids in cal-events.json); tidy them to the StreamYard studio.
-2. `series_page.py` lacks the room lines and "Two rooms" section added by hand
-   to the live series page; carry them in before the next rebuild.
+1. ~~Google Calendar entries for the four Learning Circles~~ done 22 Dec:
+   Meet links off, StreamYard studio as place, studio + YouTube in notes.
+2. ~~`series_page.py` room lines and "Two rooms"~~ done 22 Dec: a rebuild now
+   matches the live page (only the shared head's newer CSS version differs).
 3. A short StreamYard test with Fiona before 30 Dec: taking a guest off stage,
    camera off, what viewers see. 30 Dec at 18:00 UT is the first Learning
    Circle; Ana presses Go Live herself.

@@ -35,4 +35,13 @@
   Subscribers" with "Subscribed to → tags → <tag>". The "Review Broadcast"
   modal shows the recipient count and a black "Send email" button. Helpers
   stop at that modal; the main agent sends.
+- **Edit a letter's body:** Ana's letters are one custom HTML block. Hover the
+  block and press its "Edit" (the block's toolbar can cover it), change only
+  the passage in the "Edit HTML" box, then Save. Kit autosaves the draft;
+  reload the page and read the text back.
+- **Send a test:** on `/campaigns/<id>/draft`, the eye icon "Open preview
+  email", then "Send test email", then "Send preview". The address is already
+  Ana's own. Reload the draft first: a test sent without a fresh load may
+  never arrive, though Kit says "Sent". It lands in Gmail's Promotions tab;
+  check with gws, not by eye.
 - **Tags so far:** "Mother Spirit hosts" 27089252 (Fiona and Megan, 9 Dec 2026).

@@ -39,12 +39,17 @@
   block and press its "Edit" (the block's toolbar can cover it), change only
   the passage in the "Edit HTML" box, then Save. Kit autosaves the draft;
   reload the page and read the text back.
+  The box is a Slate editor that keeps its own copy of the text. For more than
+  a short passage, select the range and dispatch a `paste` ClipboardEvent whose
+  DataTransfer holds the new text; that saves. `execCommand('insertText')` over
+  a long range looks right in the box but does not save (22 Dec 2026).
 - **Send a test:** on `/campaigns/<id>/draft`, the eye icon "Open preview
   email", then "Send test email", then "Send preview". The address is already
   Ana's own. Reload the draft first: a test sent without a fresh load may
   never arrive, though Kit says "Sent". It lands in Gmail's Promotions tab;
   check with gws, not by eye.
 - **Send only to those who had an earlier letter:** on the Publish step, "Add
-  Filter" → "Subscription date" → before → the day. Look at the count beside
+  Filter" → "Subscription date" → before → the day (or "after", for those who
+  joined since). Look at the count beside
   "Select your subscribers" before Continue: the list grows between letters.
 - **Tags so far:** "Mother Spirit hosts" 27089252 (Fiona and Megan, 9 Dec 2026).

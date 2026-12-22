@@ -44,9 +44,13 @@ For the next conversation. Ana is in Oaxaca to about 8 March 2027.
   Ana's word (22 Dec).
 - The new-hour letter went to the 19 on 22 Dec, 18:56 UT (Kit broadcast
   27801911; source living-year `letters/2026-12-22-from-plant-to-body-new-hour.md`).
-- Still open: two people joined the list on 22 Dec after the morning letter
-  and have had neither letter; the Sharing Circle recording line on Cal.com
-  still says "only Ana" in clips.
+- The updated series letter went to the two who joined on 22 Dec, 19:15 UT
+  (Kit broadcast 27802845; source living-year
+  `letters/2026-12-22-from-plant-to-body-for-new-readers.md`).
+- Still open: the Sharing Circle recording line on Cal.com still says "only
+  Ana" in clips; the two Community Call booking descriptions (8379517,
+  8379518) lost their line breaks, each shown as a stray "n", which breaks a
+  link. Ana has been told of both and has not answered yet.
 
 ## Where things are
 

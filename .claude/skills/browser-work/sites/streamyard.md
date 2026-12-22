@@ -7,7 +7,8 @@ StreamYard has no public API (checked 21 Dec 2026); broadcasts are made in the b
 ## Sign-in
 
 Ana's Chrome (Claude in Chrome). Free plan: 6 on screen, local recording 2 h/month,
-one destination per stream. Ana Seahawk's YouTube channel is a connected destination.
+one destination per stream. Connected YouTube destinations include Ana Seahawk and
+Mother Spirit (@MotherSpiritCommunity; StreamYard shows no handle, hover for the name).
 
 ## Routes
 
@@ -16,6 +17,13 @@ one destination per stream. Ana Seahawk's YouTube channel is a connected destina
   description, privacy, schedule (the scheduler shows CST). A "Try StreamYard Advanced"
   box may appear on the first click: close it with X and click again. Never press its
   "Continue". Unticking the referral line in the description opens an upgrade box: leave it.
+- **Change a broadcast's destination:** three-dot menu → Edit → pick the new channel,
+  deselect the old. Removing the old one resets the broadcast to "Record only" and wipes
+  description, schedule and privacy: fill them in again before saving. Leave "Delete on
+  YouTube" unticked unless Ana has said to delete; the old upcoming post then stays on
+  the old channel. The studio link does not change; a new YouTube post is made.
+- **Read the right studio link:** take it from that row's own "Enter studio" href; the
+  first link on the page belongs to whichever broadcast is listed first.
 - **Guest link:** the studio URL (streamyard.com/<code>) is the guest invite link.
 - Scheduled streams never go live on their own: Go Live in the studio at the hour.
 

@@ -34,6 +34,17 @@ For the next conversation. Ana is in Oaxaca to about 8 March 2027.
 4. Earlier: review the shorts, seals and Telling a Series drafts; deepen
    Movement II.
 
+## Since (22 Dec, later)
+
+- From Plant to Body is held by Ana, Fiona and Megan. Every Circle starts at
+  16:30 UT (10:30 CST). There are three Speak seats, and the streams are on
+  Mother Spirit's YouTube channel. Cal.com, Google Calendar, StreamYard, the
+  site and the Mother Spirit pages are all updated (see the running record).
+- Still open: the old four upcoming posts on Ana Seahawk's YouTube channel
+  (c32rotLQjnk, MY4elzrmFSw, 32yfHAaBEuE, uh-uVKRorlc) are waiting for her
+  word to delete; the 19 subscribers had the old hours in the 22 Dec letter;
+  the Sharing Circle recording line still says "only Ana" in clips.
+
 ## Where things are
 
 - Running record: the-vessel `in-development/sky-calendar-2027/how-this-series-was-made.md`

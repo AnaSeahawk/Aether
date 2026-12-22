@@ -44,4 +44,7 @@
   Ana's own. Reload the draft first: a test sent without a fresh load may
   never arrive, though Kit says "Sent". It lands in Gmail's Promotions tab;
   check with gws, not by eye.
+- **Send only to those who had an earlier letter:** on the Publish step, "Add
+  Filter" → "Subscription date" → before → the day. Look at the count beside
+  "Select your subscribers" before Continue: the list grows between letters.
 - **Tags so far:** "Mother Spirit hosts" 27089252 (Fiona and Megan, 9 Dec 2026).

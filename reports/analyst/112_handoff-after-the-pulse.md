@@ -42,8 +42,11 @@ For the next conversation. Ana is in Oaxaca to about 8 March 2027.
   site and the Mother Spirit pages are all updated (see the running record).
 - The old four upcoming posts on Ana Seahawk's channel were deleted on
   Ana's word (22 Dec).
-- Still open: the 19 subscribers had the old hours in the 22 Dec letter;
-  the Sharing Circle recording line still says "only Ana" in clips.
+- The new-hour letter went to the 19 on 22 Dec, 18:56 UT (Kit broadcast
+  27801911; source living-year `letters/2026-12-22-from-plant-to-body-new-hour.md`).
+- Still open: two people joined the list on 22 Dec after the morning letter
+  and have had neither letter; the Sharing Circle recording line on Cal.com
+  still says "only Ana" in clips.
 
 ## Where things are
 

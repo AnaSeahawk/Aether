@@ -50,9 +50,9 @@ For the next conversation. Ana is in Oaxaca to about 8 March 2027.
 - On Ana's word (22 Dec): the five Sharing Circles' recording line on Cal.com
   names Ana, Megan and Fiona, and the two Community Call booking descriptions
   have their line breaks back.
-- Still open: the general recording line on anaseahawk.com Conversations and
-  Mother Spirit Gatherings says "only Ana" in clips; the Sharing Circle pages
-  link to the first of these.
+- The general recording line on Conversations and Mother Spirit Gatherings now
+  says "the hosts" (Ana, 22 Dec, after a preview). The Community Call page and
+  circle.mother-spirit.com keep "only Ana".
 
 ## Where things are
 

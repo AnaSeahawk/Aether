@@ -17,6 +17,8 @@ Mother Spirit (@MotherSpiritCommunity; StreamYard shows no handle, hover for the
   description, privacy, schedule (the scheduler shows CST). A "Try StreamYard Advanced"
   box may appear on the first click: close it with X and click again. Never press its
   "Continue". Unticking the referral line in the description opens an upgrade box: leave it.
+  Privacy starts as Public, so set Unlisted; privacy, hour, minutes and AM/PM are
+  plain selects. The row's three-dot menu → "View on YouTube" holds the video id.
 - **Change a broadcast's destination:** three-dot menu → Edit → pick the new channel,
   deselect the old. Removing the old one resets the broadcast to "Record only" and wipes
   description, schedule and privacy: fill them in again before saving. Leave "Delete on

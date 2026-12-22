@@ -21,6 +21,11 @@ in with these channels:
 - **Channel links:** Customization → Profile → Links → edit a row in place →
   Publish (top right). Studio confirms with "Changes published".
 
+- **Delete a video:** studio.youtube.com/video/<id>/edit (Studio must be on the owning
+  channel first, or the page is blank/"Oops") → ⋮ top right → Delete → tick "I understand…"
+  → Delete forever. Check the dialog's title and date before confirming. Only on Ana's own
+  word in chat; a helper refuses a relayed yes, so the main agent clicks.
+
 ## Checking results
 
 Run `curl -sL -A "Mozilla/5.0" https://www.youtube.com/@<handle>/about` and grep

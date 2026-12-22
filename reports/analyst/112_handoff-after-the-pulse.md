@@ -28,11 +28,17 @@ For the next conversation. Ana is in Oaxaca to about 8 March 2027.
    Meet links off, StreamYard studio as place, studio + YouTube in notes.
 2. ~~`series_page.py` room lines and "Two rooms"~~ done 22 Dec: a rebuild now
    matches the live page (only the shared head's newer CSS version differs).
-3. A short StreamYard test with Fiona before 30 Dec: taking a guest off stage,
-   camera off, what viewers see. 30 Dec at 18:00 UT is the first Learning
-   Circle; Ana presses Go Live herself.
+3. ~~StreamYard test with Fiona~~ set for 23 Dec (Ana, 22 Dec).
 4. Earlier: review the shorts, seals and Telling a Series drafts; deepen
    Movement II.
+5. The move to 10:30 CST left five sky lines on the live series page out of
+   step (`skywhy.py`), for Ana's yes before any change. In CST: last quarter
+   30 Dec 13:00, new Moon 7 Jan 14:24 and first quarter 15 Jan 14:35 now fall
+   after their Circles; 6 Feb opens half an hour after the eclipse, not two;
+   Neptune's crossing on 26 Feb (about 11:30 by the storyboard) now falls
+   during the Circle. The storyboard still has the old hours, date lines,
+   single host and recording line, and its 7 January Circle is built around
+   the new Moon at 14:24.
 
 ## Since (22 Dec, later)
 

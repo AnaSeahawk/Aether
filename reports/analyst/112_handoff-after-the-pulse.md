@@ -35,7 +35,8 @@ For the next conversation. Ana is in Oaxaca to about 8 March 2027.
 6. The storyboard still has the old hours, date lines, single host and
    recording line. Its 7 January Circle closes on the new Moon at 14:24, but
    now ends at 12:00: Ana to decide the close.
-7. Ana to choose one of three promo scripts for 23 Dec, 11:00 CST.
+7. The promo for 23 Dec, 11:00 CST: loose outline in `promo-outline.md`, for
+   Ana to read.
 
 ## Since (22 Dec, later)
 

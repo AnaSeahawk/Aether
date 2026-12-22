@@ -47,10 +47,12 @@ For the next conversation. Ana is in Oaxaca to about 8 March 2027.
 - The updated series letter went to the two who joined on 22 Dec, 19:15 UT
   (Kit broadcast 27802845; source living-year
   `letters/2026-12-22-from-plant-to-body-for-new-readers.md`).
-- Still open: the Sharing Circle recording line on Cal.com still says "only
-  Ana" in clips; the two Community Call booking descriptions (8379517,
-  8379518) lost their line breaks, each shown as a stray "n", which breaks a
-  link. Ana has been told of both and has not answered yet.
+- On Ana's word (22 Dec): the five Sharing Circles' recording line on Cal.com
+  names Ana, Megan and Fiona, and the two Community Call booking descriptions
+  have their line breaks back.
+- Still open: the general recording line on anaseahawk.com Conversations and
+  Mother Spirit Gatherings says "only Ana" in clips; the Sharing Circle pages
+  link to the first of these.
 
 ## Where things are
 

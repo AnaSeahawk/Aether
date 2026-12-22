@@ -15,14 +15,15 @@ Proposed in report 075 (June 28), carried unbuilt through reports 077, 079, and
 | Surface | Repo | Visibility | What belongs here |
 |---|---|---|---|
 | Coordination seed | `aether` | **public** | Agent instructions, protocols, skills, analyst/writer/curator/researcher reports |
-| Sovereign Biophysics | `Components/website` | **public** | The reader-facing archive: orientation, method, experiments, analysis, synthesis, Dictionary |
-| Mother Spirit | `Components/mother-spirit-webpage` | **public** | Public-facing site for the Mother Spirit call |
-| Wiki | `Components/wiki` | public | Historical, dormant |
-| Bibliography | `Components/bibliography` | public | Acquired texts by topic folder |
+| anaseahawk.com | `Components/website` | **public** | The whole website, with Sovereign Biophysics as one of its rooms. The map is its `ARCHITECTURE.md`; wording that repeats is in its `golden/` |
+| Mother Spirit | `Components/mother-spirit-webpage` | **public** | mother-spirit.com: the community, its calls and gatherings |
+| Wiki | `Components/wiki` | **public** | Historical, dormant |
+| Bibliography | `Components/bibliography` | **public** | Public-domain and openly licensed books by topic folder. Copyrighted books go to the private Drive shelf, never here |
 | The Water of Life | `Components/the-water-of-life` | **public** | The archive's one home (submodule): the site, published observations, founding document, templates. Private side: `~/Git/water-of-life-keeping`. Wording and terms: `Components/website/golden/water-of-life.md` |
 | The Vessel | `Components/the-vessel` | **private** | Everything operational, relational, intimate, or unreviewed |
 | The Solar Journal | `Components/solar-journal` | **private** | The journal as a product: artboards, canvas, published design. Part of The Living Year. Private until release. |
 | The Names of Light | `Components/the-names-of-light` | **private** | Fiona Gardner's children's series, co-developed with Ana: manuscripts, series bible, journal, character and illustration development. Collaboration-private; nothing leaves without Fiona's agreement and Ana's approval. Photographs of real people stay in Drive, never here. |
+| Workshops | `Components/workshops` | **private** | Workshop manuals and session plans. Never on the website. |
 
 `aether` being public is the single most-missed fact in this archive's history.
 Five analyst reports reached it carrying private material before anyone noticed.

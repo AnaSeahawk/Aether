@@ -252,8 +252,9 @@ reports/001_<slug>.md
 ...
 ```
 
-Find the next global number by scanning files directly in `reports/` and
-directly in `reports/<role>/`, then incrementing the highest prefix. Ignore
+`reports/README.md` lists every report and names the next global number. Confirm
+it by scanning files directly in `reports/` and directly in `reports/<role>/`,
+then add the new report's line and raise the number there. Ignore
 files nested inside a dynamic session-lane directory.
 
 Dynamic session-lane reports use a sequence local to their unique directory,
@@ -311,7 +312,8 @@ git add Components/website
 git commit -m "update website submodule after <description>"
 ```
 
-All three submodules use SSH remotes (`git@github.com:AnaSeahawk/...`).
+All nine submodules use SSH remotes (`git@github.com:AnaSeahawk/...`). The
+root `README.md` lists them; `protocols/active-surfaces.md` says which are public.
 
 ### Bibliography and Book Acquisition
 

@@ -3,12 +3,31 @@
 This repo is the seed workspace for Aether, Ana Seahawk's AI partner. It hosts shared agent instructions, foundational writing, and linked sources as submodules.
 
 ## Structure
-- `AGENTS.md` — agent operating instructions for this repo.
-- `soul.md` — synthesized themes and tone drawn from Ana Seahawk’s recent writings.
-- `Components/` — Ana Seahawk’s public repos as git submodules (sources and references).
+
+| Path | Holds |
+|---|---|
+| `AGENTS.md`, `CLAUDE.md` | instructions for the agents: Codex reads the first, Claude the second |
+| `soul.md` | the voice and themes drawn from Ana Seahawk's writing |
+| `Components/` | Ana's repositories, as git submodules |
+| `.agents/skills/`, `.claude/skills/` | the skills, most of them shared between the two |
+| `protocols/` | which surfaces are public, and how agents share the work |
+| `reports/` | reports by number; its [README](reports/README.md) is the index |
+| `handover/` | session handovers, November to 5 December 2026. Later ones are in `reports/analyst/` |
+| `tools/`, `tests/` | small helpers and their checks |
 
 ## Submodules
-The sources live in `Components/` to keep the root clean and the modules explicit.
+
+| Submodule | What it is | Visibility |
+|---|---|---|
+| [website](Components/website/) | [anaseahawk.com](https://anaseahawk.com/) | public |
+| [mother-spirit-webpage](Components/mother-spirit-webpage/) | [mother-spirit.com](https://mother-spirit.com/) | public |
+| [the-water-of-life](Components/the-water-of-life/) | [water.mother-spirit.com](https://water.mother-spirit.com/) | public |
+| [bibliography](Components/bibliography/) | the public shelf of the library | public |
+| [wiki](Components/wiki/) | early Mother Spirit notes, resting since 2024 | public |
+| the-vessel | the private archive and working drafts | private |
+| solar-journal | The Solar Journal | private |
+| the-names-of-light | a book made with another author | private |
+| workshops | teaching manuals | private |
 
 Common operations:
 
@@ -83,7 +102,7 @@ section 11 for public versus private report placement.
 
 - [Sovereign Biophysics](Components/website/sovereign-biophysics-distillation/) — a living research archive of endogenous distillation
 - [The Water of Life](Components/the-water-of-life/) — a cooperative archive of firsthand accounts of auto-urine practice, retold with light editing ([water.mother-spirit.com](https://water.mother-spirit.com/))
-- [Mother Spirit](https://linktr.ee/motherspirit) — community
+- [Mother Spirit](https://mother-spirit.com/) — community
 
 ## Support this work
 

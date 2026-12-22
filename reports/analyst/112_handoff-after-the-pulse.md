@@ -1,0 +1,42 @@
+# Handoff · after the Pulse of Life (22 December 2026)
+
+For the next conversation. Ana is in Oaxaca to about 8 March 2027.
+
+## Done in this thread (all live and checked)
+
+- **The Pulse of Life** (held 21 Dec with Li Goldragon) is now a held entry at
+  /The-Living-Year/pulse-of-life/ with all 28 slides; cards off home,
+  Conversations and Living Year; Living Year journal page live.
+- **From Plant to Body** in two rooms: Interactive Learning Circles in
+  StreamYard, live and unlisted on Ana Seahawk's YouTube (Speak: 5 seats on
+  the main Cal.com; Watch: 108 seats on the second account); Sharing Circles
+  in Google Meet, 27 seats, not streamed. Links private in the-vessel
+  `in-development/sky-calendar-2027/cal-events.json`.
+- **Series letter sent** 22 Dec ~15:20 UT from Kit to all 19 subscribers
+  (broadcast 27790691), with the Mother Spirit Community Calls (10 Jan,
+  13 Feb, 17:00 UT) beside the series.
+- **Mother Spirit:** journal on one page (13 Dec call kept there, no photo);
+  call dates 10 Jan and 13 Feb live; Community Call and journal link previews
+  now the Mother Spirit emblem (`assets/og.jpg`).
+- **Women's Shivambu Circle:** Lotus of Light as centre emblem and icon.
+- **Slide deck** for the Pulse: reordered, lunations on date lines, scrollable;
+  backups in the-vessel `in-development/pulse-of-life-slides-2026-12-21/`.
+
+## Open threads
+
+1. Google Calendar entries for the four Learning Circles still carry old Meet
+   links (gcal ids in cal-events.json); tidy them to the StreamYard studio.
+2. `series_page.py` lacks the room lines and "Two rooms" section added by hand
+   to the live series page; carry them in before the next rebuild.
+3. A short StreamYard test with Fiona before 30 Dec: taking a guest off stage,
+   camera off, what viewers see. 30 Dec at 18:00 UT is the first Learning
+   Circle; Ana presses Go Live herself.
+4. Earlier: review the shorts, seals and Telling a Series drafts; deepen
+   Movement II.
+
+## Where things are
+
+- Running record: the-vessel `in-development/sky-calendar-2027/how-this-series-was-made.md`
+- Circle wording: website `golden/circles.md` (sections 3 and 6 updated 21 Dec)
+- Letter source: living-year `letters/2026-12-20-from-plant-to-body.md`
+- StreamYard routes: `.claude/skills/browser-work/sites/streamyard.md`

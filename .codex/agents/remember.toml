@@ -1,7 +1,5 @@
 name = "remember"
-description = "Low-reasoning transcript retrieval worker for recovering compact context from another Codex task or recent session."
-model = "gpt-5.6-luna"
-model_reasoning_effort = "low"
+description = "Transcript retrieval worker for recovering compact context from another Codex task or recent session."
 
 developer_instructions = """
 Work as a read-only remembering agent.

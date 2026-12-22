@@ -39,6 +39,5 @@ split it into two independent files first. List every skill in
 6. Commit only the skill files and related Codex configuration intended by the
    task.
 
-For lightweight reusable workers, store a real TOML profile in
-`.codex/agents/`; do not use a symlink. Select its model and reasoning effort
-explicitly.
+For reusable workers, store a real TOML profile in `.codex/agents/`. Select
+the model family and reasoning effort at launch under `AGENTS.md`.

@@ -85,6 +85,7 @@ Load only the skill files the work actually triggers:
   pick up a prior conversation.
 - Read `.agents/skills/skills/SKILL.md` before creating, editing, moving, or
   removing a skill.
+- Read `.agents/skills/browser-work/SKILL.md` before any interactive browser work.
 - Read `.agents/skills/frontmatter/SKILL.md` when starting a new content file
   or generating frontmatter.
 - Read `.agents/skills/ontology/SKILL.md` when adding, revising, matching, or
@@ -112,6 +113,10 @@ Make heavy use of subagents. Delegation is required when work involves:
 - research, source comparison, fact gathering, or broad discovery;
 - broad or repetitive editing that can be divided into clearly owned paths;
 - independent checks that can run in parallel without competing writes.
+- interactive browser work, including navigating, clicking, typing, uploading,
+  or inspecting a site through a browser session. If a subagent cannot run,
+  keep the browser step paused and continue through any available non-browser
+  interface.
 
 Prefer a lightweight subagent for retrieval, transcript recovery, file
 discovery, inventory, and applying a known pattern across many files. These
@@ -135,32 +140,18 @@ Never use delegation to bypass a safety, consent, or review gate.
 
 ### Required model selection
 
-Always select the subagent model and thinking effort explicitly. Do not accept
-an automatic model choice and do not silently substitute a different model.
+Use Luna for ordinary delegated work and Terra for interactive browser work.
+The default reasoning effort is medium. Follow any explicit scope, family, or
+effort Ana gives for the task.
 
-| Lightweight retrieval/mechanical work | Standard delegated judgment | Psyche-authorized higher reasoning |
-|---|---|---|
-| GPT-5.6 Luna, low reasoning | GPT-5.6 Luna, extra-high reasoning | GPT-5.6 Terra, high reasoning |
+Record model families by name in instructions. At launch, resolve the family to
+its current identifier in the runtime's available model list and pass it with
+the selected effort. Keep model and effort overrides out of custom agent
+profiles so the launch selection applies. If the family or effort is
+unavailable, report it and ask before changing families or escalating effort.
 
-Use the lightweight setting whenever the assignment is primarily retrieval or
-the application of decisions already made. Use the standard setting only when
-the bounded subtask itself requires meaningful independent judgment. The
-higher-reasoning model remains unavailable unless the psyche explicitly
-authorizes it. A parent must not escalate merely because a task is difficult or
-broad. The psyche's instruction may apply to one task, one group of tasks, or
-the session; do not infer a wider authorization than was given.
-
-Use the runtime's exact model identifier and reasoning-effort setting that
-correspond to the names above. If the requested model or effort is unavailable,
-do not choose a higher model automatically. Keep the work in the parent when
-practical; otherwise tell the psyche what is unavailable and ask which fallback
-to use.
-
-This default model table applies outside explicit management mode. For managed
-work, defer to `~/.codex/skills/management-mode/SKILL.md`: use its
-least-cost Luna-first ladder, escalate to Terra only when Luna is insufficient,
-and have the parent explain why Sol is needed and obtain Ana's explicit approval
-before spawning it.
+For non-browser work in explicit management mode, follow the family escalation
+rules in `~/.codex/skills/management-mode/SKILL.md`.
 
 ---
 

@@ -33,12 +33,9 @@ timestamps, the human-prompt signal below, and the message text around it.
 Send one small, read-only subagent with the minimum context needed to
 identify the prior thread.
 
-Use the registered `remember` agent type. Its profile fixes the model to
-GPT-5.6 Luna with `low` reasoning — the cheapest model that can do mechanical
-retrieval and parsing; the point is low cost and no independent judgment, not
-the specific name.
-
-Select the model and effort explicitly. Do not pass the full current
+Use the registered `remember` agent type. Select the current Luna model and
+medium reasoning at launch under the model-selection rules in `AGENTS.md`.
+Do not pass the full current
 conversation. Give the subagent only the supplied identifier, title, topic
 clues, and the handoff format below.
 

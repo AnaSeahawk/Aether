@@ -23,10 +23,9 @@ Use this skill when:
 
 ## Who holds the archive
 
-The Water of Life is a cooperative archive, maintained by Ana Seahawk
-with the support of Fiona Gardner (GitHub `fiology`) and Megan Macdonald
-(GitHub `ExpansionHealing`). Ana maintains it; Fiona and Megan support
-it. On the site their names link to `anaseahawk.com`,
+The Water of Life is kept by Ana Seahawk, with Fiona Gardner (GitHub
+`fiology`) and Megan Macdonald (GitHub `ExpansionHealing`), and held by
+Mother Spirit. Ana maintains it; Fiona and Megan support it. On the site their names link to `anaseahawk.com`,
 `fionagardner.org`, and `expansionhealing.ca`.
 
 ---
@@ -251,8 +250,8 @@ What the privacy page promises, and this workflow keeps:
 - A name appears only when one is given; it comes off the site on request.
 - Email is optional and only for the mailing list of upcoming events.
   Never published, never connected to an account.
-- The submission is deleted once the account is published; recordings
-  once the account is retold.
+- The submission, and any recording with its transcript, are deleted once
+  the account is retold and published.
 - Submissions and the mailing list are seen by the archive's keepers
   (Ana, with Fiona and Megan supporting). Everyday tools keep it
   running: email, Formspree, GitHub.

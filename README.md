@@ -12,7 +12,6 @@ This repo is the seed workspace for Aether, Ana Seahawk's AI partner. It hosts s
 | `.agents/skills/`, `.claude/skills/` | the skills, most of them shared between the two |
 | `protocols/` | which surfaces are public, and how agents share the work |
 | `reports/` | reports by number; its [README](reports/README.md) is the index |
-| `handover/` | session handovers, November to 5 December 2026. Later ones are in `reports/analyst/` |
 | `tools/`, `tests/` | small helpers and their checks |
 
 ## Submodules

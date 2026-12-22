@@ -106,8 +106,8 @@ The roles and the root share one number series. Some numbers were used twice
 | 108 | 2026-10-24 | analyst | [Ana Seahawk: The Tree as Release Map](analyst/108_ana-seahawk-tree-release-map.md) |
 | 109 | 2026-12-04 | curator | [Somatic Awareness release](curator/109_somatic-awareness-release.md) |
 | 110 | 2026-12-11 | analyst | [Codex browser delegation](analyst/110_codex-browser-delegation.md) |
-| 111 | 2026-12-19 | analyst | [Handoff: entering the Circles into the calendar](analyst/111_handoff-circles-into-the-calendar.md) |
-| 112 | 2026-12-22 | analyst | [Handoff · after the Pulse of Life (22 December 2026)](analyst/112_handoff-after-the-pulse.md) |
+| 111 | 2026-12-19 | analyst | Handoff: entering the Circles into the calendar. Now in the Vessel, `90-ops/handoffs/` |
+| 112 | 2026-12-22 | analyst | Handoff: after the Pulse of Life. Now in the Vessel, `90-ops/handoffs/` |
 | — | 2026-11-22 | writer | [The Life Behind the Work](writer/about-life-behind-the-work-draft.md) |
 
 ## Session reports

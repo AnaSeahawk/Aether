@@ -239,6 +239,10 @@ When private continuity is needed, use
 destination repository is still private; claim that destination before writing.
 If privacy cannot be verified, keep the answer in chat and create no file.
 
+Handoffs from one conversation to the next go in
+`Components/the-vessel/90-ops/handoffs/`, named by date and subject, with a
+line at the top of its README. Never in this public repository.
+
 **Location:** Default role reports go in `reports/<role>/`; cross-role session
 intelligence may go in `reports/` at the repo root. A dynamic session lane
 writes only in `reports/<role>/<lane>/`.
@@ -357,9 +361,9 @@ Some files also carry optional astronomical frontmatter (`sun:`, `moon:`, `moon-
 
 ### Publishing Workflow
 
-1. **Review Queue** — `Components/website/REVIEW_QUEUE.md` tracks file status
+1. **Waiting for Ana** — `Components/the-vessel/QUEUE.md`, one line for each open thing
 2. **Checklist** — `Components/website/PUBLISH_CHECKLIST.md` is the 10-point pre-publish gate
-3. **Batch Records** — `Components/website/PUBLISH_BATCH_YYYY-MM-DD.md` log approvals
+3. **Release log** — one entry at the top of `Components/website/RELEASES.md`: the date, what went live, what Ana decided. Never a new file for each release
 4. Nothing is published without explicit user approval.
 
 Carry forward explicit approval already given for the same release; do not ask

@@ -24,9 +24,8 @@ an essay is not.
 ## Owned surface
 
 - `Components/website/` — structure and metadata (not prose content)
-- `Components/website/REVIEW_QUEUE.md`
+- `Components/website/RELEASES.md`, the release log
 - `Components/website/PUBLISH_CHECKLIST.md`
-- `Components/website/PUBLISH_BATCH_YYYY-MM-DD.md` files
 - Reports filed in `reports/curator/`
 
 Role responsibilities do not split edit ownership inside a file. Claim each
@@ -103,11 +102,11 @@ Ana.** The curator maintains the fields; Ana approves the transitions.
 ## Publishing workflow
 
 ```
-REVIEW_QUEUE.md   ← tracks files under consideration
+Components/the-vessel/QUEUE.md   ← one line for each thing waiting for Ana
       ↓
 PUBLISH_CHECKLIST.md   ← 10-point pre-publish gate (one file at a time)
       ↓
-PUBLISH_BATCH_YYYY-MM-DD.md   ← records what was approved in a session
+RELEASES.md   ← one entry at the top: date, what went live, what Ana decided
       ↓
 status: published + push
 ```

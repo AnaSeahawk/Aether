@@ -31,14 +31,11 @@ For the next conversation. Ana is in Oaxaca to about 8 March 2027.
 3. ~~StreamYard test with Fiona~~ set for 23 Dec (Ana, 22 Dec).
 4. Earlier: review the shorts, seals and Telling a Series drafts; deepen
    Movement II.
-5. The move to 10:30 CST left five sky lines on the live series page out of
-   step (`skywhy.py`), for Ana's yes before any change. In CST: last quarter
-   30 Dec 13:00, new Moon 7 Jan 14:24 and first quarter 15 Jan 14:35 now fall
-   after their Circles; 6 Feb opens half an hour after the eclipse, not two;
-   Neptune's crossing on 26 Feb (about 11:30 by the storyboard) now falls
-   during the Circle. The storyboard still has the old hours, date lines,
-   single host and recording line, and its 7 January Circle is built around
-   the new Moon at 14:24.
+5. ~~Five sky lines out of step after the move to 10:30 CST~~ live 22 Dec.
+6. The storyboard still has the old hours, date lines, single host and
+   recording line. Its 7 January Circle closes on the new Moon at 14:24, but
+   now ends at 12:00: Ana to decide the close.
+7. Ana to choose one of three promo scripts for 23 Dec, 11:00 CST.
 
 ## Since (22 Dec, later)
 

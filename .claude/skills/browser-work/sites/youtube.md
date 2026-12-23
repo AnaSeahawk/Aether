@@ -41,3 +41,8 @@ for `q=http` to list the channel's links without a browser.
   - **Going public:** /video/<id>/edit → Visibility → Public → Done → Save. YouTube's
     checks take about 10 minutes; "still checking your content" means wait, not Publish
     anyway. Confirm signed out with youtube.com/oembed?url=<link>.
+- **Find streams, unlisted ones too:** /channel/<id>/videos/live (the address ending in
+  /content/live shows an error page). Studio → the video → Editor trims a stream already
+  on the channel, so a long recording need not be uploaded again.
+- **Memberships** (help page 13429240, read 23 Dec 2026): 500 subscribers, 3 public uploads
+  in 90 days, and 3,000 watch hours in a year or 3 million Shorts views in 90 days.

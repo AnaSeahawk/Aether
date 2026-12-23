@@ -18,8 +18,13 @@
   - "Mother Spirit" 9993901;
   - "The Soli Lunar Guide" 10224590 (uid 78f97b8f73), published 2026-11-21, "Clare"
     template, email field only;
-  - "Women's Shivambu Circle" 10224695 (uid f13d154062), published
-    2026-11-21, used by circle.mother-spirit.com.
+  - "Women’s Śivāmbu Circle" 10224695 (uid f13d154062), published
+    2026-11-21, used by circle.mother-spirit.com. Its confirmation email has
+    words of its own since 2026-12-23, signed Ana, Megan and Fiona, and
+    confirming leads back to the Circle's page.
+- **Edit a confirmation email:** Settings, "Confirmation email", "Edit Email
+  Contents". Triple-click a line and type over it; the button's label the same
+  way. Save there, Save in Settings, then "Save & Publish". Reload and read back.
 - **Recommendations (Creator Network):** `/creator-network`, then Settings,
   then Recommendations. "Edit" picks which forms show other creators'
   newsletters; as of 2026-11-21 none do, and "Enable by default" is off.

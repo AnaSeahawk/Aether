@@ -29,12 +29,14 @@ Golden Document, `Components/website/golden/offers-and-giving.md`.
   card buttons read "Details →" and lead to that page, whose Register button
   opens the Cal.com event (see the action-buttons skill).
 
-The second account (`cal.com/anaseahawk-circles`, `--account circles`) is kept
-but paused, with nothing linked to it. Its sign-in email is private: it carries
-a name Ana keeps out of public view. Never write it into this repo or onto a
-page. Two accounts were used from 27 Nov to 13 Dec 2026 for two seat tiers
-(speaking and listening), because one Cal.com host can't take two events in
-the same hour; that is retired. If tiers ever return, that was the answer.
+**An Interactive Learning Circle has two events** (since 21 Dec 2026, golden
+section 3): **Speak** on the main account, three seats, carrying the StreamYard
+studio link; **Watch** on the second account (`cal.com/anaseahawk-circles`,
+`--account circles`), slug ending `-watch`, 108 seats, carrying the unlisted
+YouTube link, `hideOrganizerEmail` on. Two accounts, because one Cal.com host
+can't take two events in the same hour. The second account's sign-in email is
+private: it carries a name Ana keeps out of public view. Never write it into
+this repo or onto a page.
 
 ## Use tools/calcom first
 
@@ -84,7 +86,8 @@ Make one event:
 - **Payment:** for a Paid Seat only, PayPal at the price, paid on booking. The
   API cannot set payment; turn it on in the Cal.com web app (event → Apps →
   PayPal). Free to Book and Dāna leave PayPal off.
-- **Video link:** Ana uses Google Meet. Make the Circle's event in her primary
+- **Video link:** a Sharing Circle is held in Google Meet (a Learning Circle in
+  StreamYard, as above). Make the Circle's event in her primary
   Google Calendar with a Meet link (see the Gmail access memory), then set it
   as the location: `update-event-type` with
   `{"locations":[{"type":"link","link":…,"public":false}]}`.
@@ -110,13 +113,13 @@ The Community Call is always Dāna, with 36 seats (a third of 108; Ana, 21 Dec 2
 one-date booking window, Meet link as the location. The first was 13 Dec 2026
 (event 8192992); copy its description for each new date.
 
-Its description always ends with the sign-up line, then the Open Circle page
+Its description always ends with the sign-up line, then the Community Call page
 (Ana, 12 Dec 2026):
 
 ```
 Invitations to future Open Circles come through the Mother Spirit letter. To receive them, sign up at https://mother-spirit.com/#posted-h
 
-https://mother-spirit.com/gatherings/open-circle/
+https://mother-spirit.com/gatherings/community-call/
 ```
 
 Guests who book are not added to Kit: they join the letter themselves, by

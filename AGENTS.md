@@ -61,6 +61,9 @@ See `.agents/skills/README.md` for the compact skill map.
 Load only the skill files the work actually triggers:
 
 - Always read this file and the skill file for the role you are using.
+- Read `Components/website/golden/tending-the-archive.md` before making, moving
+  or clearing away a file, and when finishing a piece of work. Ana reads and
+  keeps that page too, so speak to Ana in its plain words.
 - Read `.agents/skills/prose/SKILL.md` for drafting, editing, or evaluating prose.
 - Read `.agents/skills/writing-voice/SKILL.md` with `prose` when writing in Ana's
   voice or about her life, or turning her dictated thoughts into finished prose.

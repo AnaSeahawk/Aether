@@ -8,6 +8,11 @@ skill tree only when its instructions are genuinely identical and contain no
 harness-specific model, tool, path, or behavior. Keep differing skills as
 independent files.
 
+Where things live, how finished work is cleared, and what happens to strays are
+in `Components/website/golden/tending-the-archive.md`. Read it before making,
+moving or clearing away a file, and when finishing a piece of work. Ana reads
+and keeps that page too, so speak to Ana in its plain words.
+
 For retrieval, transcript recovery, file discovery, and mechanical application
 of already-made decisions, delegate to Sonnet with light thinking. Use Sonnet
 with high thinking only when the bounded subtask itself requires independent

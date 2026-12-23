@@ -49,3 +49,13 @@ for `q=http` to list the channel's links without a browser.
 - **Ana Seahawk channel** (id UC6UhKKH3-R8GhsoadsmFlPA), 23 Dec 2026: links in descriptions
   are not clickable until Ana does YouTube's one-time verification. The Earn tab gives
   subscribers and watch hours; count recent public uploads on the Content page.
+- **Trim a video in Studio** (23 Dec 2026): /video/<id>/editor → Trim and cut. Type the
+  start in the time box (H:MM:SS:FF, 30 frames a second) → New cut → type the end → tick.
+  Repeat, then Preview, then Save. Saving is permanent on YouTube, so first check that the
+  whole recording is kept elsewhere. It is applied in minutes to hours; until then viewers
+  see the old version and the editor is locked. Studio must be on the owning channel.
+  - `yt-dlp -J <link>` gives YouTube's own word timings, to check a cut list against.
+- **A long video onto a second channel:** no hands-free route found (23 Dec 2026). The Chrome
+  upload tool is too small, and StreamYard publishes only recordings in its own library
+  (up to 2 hours, Edit → Videos 16:9 → Publish). Studio → ⋮ → Download gives the trimmed
+  file; Ana drops it once into the other channel's upload window.

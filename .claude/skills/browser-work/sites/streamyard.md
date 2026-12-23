@@ -39,3 +39,14 @@ Mother Spirit (@MotherSpiritCommunity; StreamYard shows no handle, hover for the
 Plan and features: streamyard.com/plan (the info circles explain each one). Storage
 and AI clips used are at the lower left of the home page; seats are under Members.
 Help pages (support.streamyard.com) refuse automated fetches but open in Chrome.
+
+## Recordings and clips (23 Dec 2026)
+
+- Library → the recording: **Download** (whole recording, sound only) and the
+  **Local recordings** tab (each person's own camera, 1080p, own Download button).
+  "Complete upload" beside a name means that person must reopen StreamYard in the
+  same browser to finish.
+- **Edit** → Shorts and Reels (9:16): trims one unbroken stretch only, up to 3
+  minutes, everyone small with blur above and below. Its transcript can hang on
+  "Generating". **Generate clips** is their AI: Ana does not want it used.
+- Local cameras start a fraction of a second apart; line them up by their sound.

@@ -46,3 +46,6 @@ for `q=http` to list the channel's links without a browser.
   on the channel, so a long recording need not be uploaded again.
 - **Memberships** (help page 13429240, read 23 Dec 2026): 500 subscribers, 3 public uploads
   in 90 days, and 3,000 watch hours in a year or 3 million Shorts views in 90 days.
+- **Ana Seahawk channel** (id UC6UhKKH3-R8GhsoadsmFlPA), 23 Dec 2026: links in descriptions
+  are not clickable until Ana does YouTube's one-time verification. The Earn tab gives
+  subscribers and watch hours; count recent public uploads on the Content page.

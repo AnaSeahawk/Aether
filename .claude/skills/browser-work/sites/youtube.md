@@ -30,3 +30,8 @@ in with these channels:
 
 Run `curl -sL -A "Mozilla/5.0" https://www.youtube.com/@<handle>/about` and grep
 for `q=http` to list the channel's links without a browser.
+
+- **Upload a video:** Studio on the owning channel → Create → Upload videos; the hidden
+  "file-input" takes the file. The Chrome upload tool stops at 10.4 MB a call (23 Dec 2026),
+  so a full-quality Short does not fit, and packing 89 seconds into 10 MB softens the
+  picture. Links in a Short's description can be read but not tapped.

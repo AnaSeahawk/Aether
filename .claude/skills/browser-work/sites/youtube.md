@@ -57,5 +57,5 @@ for `q=http` to list the channel's links without a browser.
   - `yt-dlp -J <link>` gives YouTube's own word timings, to check a cut list against.
 - **A long video onto a second channel:** no hands-free route found (23 Dec 2026). The Chrome
   upload tool is too small, and StreamYard publishes only recordings in its own library
-  (up to 2 hours, Edit → Videos 16:9 → Publish). Studio → ⋮ → Download should give the trimmed
-  file (not yet tried); Ana drops it once into the other channel's upload window.
+  (up to 2 hours, Edit → Videos 16:9 → Publish). Studio → ⋮ → Download gives the trimmed
+  file (720p, 97 min was 584 MB); Ana drops it once into the other channel's upload window.

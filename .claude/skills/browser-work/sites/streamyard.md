@@ -6,8 +6,10 @@ StreamYard has no public API (checked 21 Dec 2026); broadcasts are made in the b
 
 ## Sign-in
 
-Ana's Chrome (Claude in Chrome). Free plan: 6 on screen, local recording 2 h/month,
-one destination per stream. Connected YouTube destinations include Ana Seahawk and
+Ana's Chrome (Claude in Chrome). Core plan, billed monthly (read
+23 Dec 2026): 10 in the studio in all, hosts included; 3 destinations per stream;
+50 h of recordings kept; 10 h per stream; 6 AI clip sets a month; one cohost seat,
+already used. Connected YouTube destinations include Ana Seahawk and
 Mother Spirit (@MotherSpiritCommunity; StreamYard shows no handle, hover for the name).
 
 ## Routes
@@ -33,3 +35,7 @@ Mother Spirit (@MotherSpiritCommunity; StreamYard shows no handle, hover for the
 
 `curl -sL -A "Mozilla/5.0" https://www.youtube.com/watch?v=<id>` and grep for
 `"isUnlisted":true` and `"isUpcoming":true`.
+
+Plan and features: streamyard.com/plan (the info circles explain each one). Storage
+and AI clips used are at the lower left of the home page; seats are under Members.
+Help pages (support.streamyard.com) refuse automated fetches but open in Chrome.

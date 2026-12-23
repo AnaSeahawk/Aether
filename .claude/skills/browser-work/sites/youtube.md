@@ -35,3 +35,9 @@ for `q=http` to list the channel's links without a browser.
   "file-input" takes the file. The Chrome upload tool stops at 10.4 MB a call (23 Dec 2026),
   so a full-quality Short does not fit, and packing 89 seconds into 10 MB softens the
   picture. Links in a Short's description can be read but not tapped.
+  - An 89-second Short packed as AV1 at about 780 kb/s fits the limit and looks only a
+    touch softer. Pages: Details (title, description, not Made for Kids) → Next → Video
+    elements, Next → Initial check, Next → Visibility: Private → Save.
+  - **Going public:** /video/<id>/edit → Visibility → Public → Done → Save. YouTube's
+    checks take about 10 minutes; "still checking your content" means wait, not Publish
+    anyway. Confirm signed out with youtube.com/oembed?url=<link>.

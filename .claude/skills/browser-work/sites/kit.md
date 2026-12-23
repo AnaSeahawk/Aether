@@ -14,8 +14,10 @@
   which makes it double opt-in. "After confirming" offers Download with a
   file upload, and Kit renames the file it is given.
 - **Forms so far:**
-  - "Ana Seahawk" 9877706 (uid f98310d679);
-  - "Mother Spirit" 9993901;
+  - "Ana Seahawk" 9877706 (uid f98310d679), older; no page uses it;
+  - "Mother Spirit" 9993901, used by mother-spirit.com. Since 2026-12-23 its
+    confirmation email has words of its own, comes from Mother Spirit
+    <letters@mother-spirit.com>, and leads to the Gatherings page;
   - "The Soli Lunar Guide" 10224590 (uid 78f97b8f73), published 2026-11-21, "Clare"
     template, email field only;
   - "Women’s Śivāmbu Circle" 10224695 (uid f13d154062), published

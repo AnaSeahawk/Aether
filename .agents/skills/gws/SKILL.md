@@ -59,6 +59,9 @@ Phoenix" (read-only).
 - **Sends:** a message to anyone else goes out only after Ana says yes to its
   recipient and words. Until then, use `--draft`. Mail to her own two
   accounts needs no ask.
+- **Following up on her own sent mail:** `+reply` answers the sender, so on a
+  message Ana sent it goes back to Ana, not to the person she wrote to. Use
+  `--to <person>`, and read the To line of the sent copy.
 - **Calendar:** write events with `sendUpdates` `none`, unless Ana asks for
   invitations to go out.
 - **Deleting:** trash, never permanent deletion, and only when the task names

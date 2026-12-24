@@ -31,7 +31,9 @@ Golden Document, `Components/website/golden/offers-and-giving.md`.
 
 **An Interactive Learning Circle has two events** (since 21 Dec 2026, golden
 section 3): **Speak** on the main account, three seats, carrying the StreamYard
-studio link; **Watch** on the second account (`cal.com/anaseahawk-circles`,
+studio link, and the replay link in the guest calendar invite
+(`calendarInvites.guest`, custom; write-only, new bookings only; never in the
+public description); **Watch** on the second account (`cal.com/anaseahawk-circles`,
 `--account circles`), slug ending `-watch`, 108 seats, carrying the unlisted
 YouTube link, `hideOrganizerEmail` on. Two accounts, because one Cal.com host
 can't take two events in the same hour. The second account's sign-in email is

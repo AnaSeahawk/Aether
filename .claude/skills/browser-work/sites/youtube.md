@@ -69,3 +69,10 @@ for `q=http` to list the channel's links without a browser.
 - **A video can change after it was checked.** Short 1 was public on both channels in the
   afternoon of 23 Dec 2026 and private on both that evening, not by the agent. Ana
   keeps it private on purpose. Ask before turning such a video public again.
+- **Ban someone** (24 Dec 2026): set on each channel separately. Studio → Settings →
+  Community moderation → User management → Hidden users → Manage (the fourth Manage) →
+  paste the person's channel address → pick the match → Done → Save. Reopen the list to
+  check. It also removes their existing comments; they are not told. The Data API bans
+  only from a comment or a live chat, so a ban by address goes through Studio.
+  - Studio keeps its own channel, apart from youtube.com: switch from Studio's own avatar
+    menu. In a half-width window the Done button falls off the edge; widen it first.

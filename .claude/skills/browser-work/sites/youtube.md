@@ -59,3 +59,13 @@ for `q=http` to list the channel's links without a browser.
   upload tool is too small, and StreamYard publishes only recordings in its own library
   (up to 2 hours, Edit → Videos 16:9 → Publish). Studio → ⋮ → Download gives the trimmed
   file (720p, 97 min was 584 MB); Ana drops it once into the other channel's upload window.
+  Done this way 23 Dec 2026. `google-chrome-stable <upload address>` opens the upload window
+  in a front tab; put the folder beside it with niri at 50% each.
+  - **Write the words after publishing, or check them again.** A draft's Edit draft →
+    Publish put the channel's default description back over the one saved on /edit.
+- **Memberships on Ana Seahawk** (23 Dec 2026): the Earn tab asks for 1,000 subscribers and
+  4,000 hours, though Mexico is on the list for the lower step (500, 3 uploads, 3,000).
+  Settings → Channel → Country of residence is empty, which may be why. Not proven.
+- **A video can change after it was checked.** Short 1 was public on both channels in the
+  afternoon of 23 Dec 2026 and private on both that evening, not by the agent. Ask Ana
+  before turning such a video public again.

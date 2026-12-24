@@ -67,5 +67,5 @@ for `q=http` to list the channel's links without a browser.
   4,000 hours, though Mexico is on the list for the lower step (500, 3 uploads, 3,000).
   Settings → Channel → Country of residence is empty, which may be why. Not proven.
 - **A video can change after it was checked.** Short 1 was public on both channels in the
-  afternoon of 23 Dec 2026 and private on both that evening, not by the agent. Ask Ana
-  before turning such a video public again.
+  afternoon of 23 Dec 2026 and private on both that evening, not by the agent. Ana
+  keeps it private on purpose. Ask before turning such a video public again.
